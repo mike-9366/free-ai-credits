@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "ace-music-free",
+    "provider": "ACE Music",
+    "product": "免费方案",
+    "owner": "ACE Music",
+    "type": "daily-credits",
+    "badge": "每日免费生成",
+    "summary": "免费方案每日生成 4 首 AI 歌曲",
+    "detail": "ACE Music 免费方案每日可生成 4 首歌曲，无需绑卡，使用共享生成队列。付费 Creator 与 Artist 方案可提高额度；免费额度适合每天做样曲、短视频配乐和背景音乐。",
+    "risk": "免费方案使用共享生成队列；每日上限 4 首",
+    "officialUrl": "https://acemusic.ai/pricing/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免绑卡",
+      "每日"
+    ],
+    "logo": "/logos2/offer_acemusic.ico"
+  },
+  {
+    "id": "nace-drex",
+    "provider": "Nace AI",
+    "product": "Drex API",
+    "owner": "Nace AI",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "5 美元注册额度，另享每月 5 美元 Drex 模型额度",
+    "detail": "新账号通过人工验证后（Google 登录或注册满 30 天的 GitHub 账号）可获 5 美元注册额度，符合条件的账号同日还会获得每月 5 美元额度。覆盖 Drex Max v2.5、Drex Max v2 等全部平台模型，无需绑卡，额度池有限。",
+    "risk": "需人工验证；每月额度要求账号注册满 30 天；额度池有限",
+    "officialUrl": "https://console.nace.ai/docs/drex/reference/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免绑卡",
+      "每月",
+      "API",
+      "新用户"
+    ],
+    "creditUsd": 5,
+    "logo": "/logos2/offer_nace.ico"
+  },
+  {
+    "id": "zed-free",
+    "provider": "Zed",
+    "product": "免费方案",
+    "owner": "Zed Industries",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "免费 AI 代码编辑器，每月含 5 美元 token 额度",
+    "detail": "Zed 编辑器本身免费，免费方案每月含 5 美元的 Zed 托管模型 token 额度，超出后按标价计费。新用户还可获得 14 天 Pro 试用，含 5 美元 GPT-6 Luna 用量和不限次数的已接受编辑预测，无需绑卡。支持自带 API Key 和本地模型。",
+    "risk": "重度使用额度偏小；付费方案超出按标价计费",
+    "officialUrl": "https://zed.dev/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免绑卡",
+      "每月",
+      "API"
+    ],
+    "creditUsd": 5,
+    "logo": "/logos2/offer_zed.png"
+  },
+  {
+    "id": "requesty-free",
+    "provider": "Requesty",
+    "product": "免费 AI 网关",
+    "owner": "Requesty",
+    "type": "daily-credits",
+    "badge": "每日免费请求",
+    "summary": "0 元模型每日 200 次免费请求，无需绑卡",
+    "detail": "免费方案每日可用所有免费模型共 200 次请求（每分钟 20 次），无需绑卡、不过期、不按 token 计费。一个 OpenAI 兼容端点即可接入 Claude Code、Cline、Cursor 等编程工具；免费模型包括 Gemma 4 31B、NVIDIA Nemotron 3 Ultra 与 3.5 Lightning。含路由、缓存与欧盟数据驻留。",
+    "risk": "每日请求额度所有免费模型共享，免费模型阵容可能调整",
+    "officialUrl": "https://www.requesty.ai/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免绑卡",
+      "每日",
+      "API"
+    ],
+    "logo": "/logos2/offer_requesty.ico"
+  },
+  {
+    "id": "freepi-free",
+    "provider": "Freepi",
+    "product": "免费 AI CLI",
+    "owner": "Freepi",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "CLI 内 Particle-1 不限量免费，其他免费模型每日享额度",
+    "detail": "无需绑卡或 API Key。登录 CLI 和桌面端后限时无限免费使用 Particle-1；DeepSeek V4.1 Flash、GLM 5.3 Flash 等免费模型使用每日免费额度，UTC 零点重置。终端展示广告，免费层对话数据可能用于训练；最多 4 个并行会话。",
+    "risk": "终端含广告，免费层数据可能用于训练，Particle-1 不限量为限时活动",
+    "officialUrl": "https://freepi.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日",
+      "不限量"
+    ],
+    "logo": "/logos2/offer_freepi.ico"
+  },
+  {
+    "id": "rime-free",
+    "provider": "Rime AI",
+    "product": "语音 API 免费计划",
+    "owner": "Rime Labs",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "每月 $50 免费额度，覆盖全部 Rime 语音模型",
+    "detail": "每个账号每月可免费使用 $50 额度的 Prism 语音到语音、Mist v3 与 Coda v2 文本转语音以及 Rime STT；无需绑卡，当月未用完不结转。仅限评估与开发用途，不得提交敏感通话音频。",
+    "risk": "当月有效不结转，仅限评估与开发用途",
+    "officialUrl": "https://www.rime.ai/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每月",
+      "API"
+    ],
+    "logo": null,
+    "creditUsd": 50
+  },
+  {
+    "id": "qiniu-conatus-free",
+    "provider": "七牛云",
+    "product": "Conatus Free",
+    "owner": "七牛云",
+    "type": "daily-token",
+    "badge": "每日 1 亿 Token",
+    "summary": "实名认证账号每日 100M 免费 Token，活动 12 月 31 日截止",
+    "detail": "完成实名认证的账号可在 2026 年 12 月 31 日 23:59（北京时间）前每日免费调用 Conatus 模型 1 亿 Token。额度每日 0 点重置且不结转，充值超过 100 元的账号每日额度提升至 10 亿 Token。",
+    "risk": "需实名认证，活动截至 2026-12-31",
+    "officialUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2026-12-31",
+    "tags": [
+      "免绑卡",
+      "每日",
+      "API",
+      "限时"
+    ],
+    "logo": null,
+    "tokens": 100000000,
+    "tokenLabel": "1 亿 Token/日"
+  },
+  {
+    "id": "railway-free",
+    "provider": "Railway",
+    "product": "Free plan",
+    "owner": "Railway",
+    "type": "monthly-credits",
+    "badge": "每月免费用量",
+    "summary": "每月 $5 资源用量，无需绑定信用卡",
+    "detail": "每个工作区都可以使用 $0 的 Free 套餐，每个计费周期包含 $5 资源用量且不结转；服务空闲后会休眠，收到请求时自动唤醒。新账号还会获得 30 天试用，限额更高并附带一次性 $5 额度。",
+    "risk": "用量按计费周期重置，服务空闲会休眠",
+    "officialUrl": "https://docs.railway.com/pricing/free-plan",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每月"
+    ],
+    "logo": "/logos2/railway_com.png",
+    "creditUsd": 5
+  },
+  {
+    "id": "codex-students",
+    "provider": "OpenAI",
+    "product": "Codex for Students",
+    "owner": "OpenAI",
+    "type": "signup-credit",
+    "badge": "学生额度",
+    "summary": "美国与加拿大认证大学生可领 $100 ChatGPT 额度",
+    "detail": "美国与加拿大的认证大学生可领取 $100 ChatGPT 额度用于 Codex；每位学生限一次，需通过学生身份验证。",
+    "risk": "仅限美国与加拿大大学生，需完成学生认证",
+    "officialUrl": "https://developers.openai.com/community/students",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "新用户"
+    ],
+    "logo": "/logos2/OpenAI_Codex.png",
+    "creditUsd": 100
+  },
+  {
+    "id": "claude-duet-credit",
+    "provider": "Claude Duet",
+    "product": "Promotional credit",
+    "owner": "Anthropic",
+    "type": "monthly-credits",
+    "badge": "每周推广额度",
+    "summary": "每周 $500 Claude Duet 额度，累计最高 $3,500，至 1 月 8 日",
+    "detail": "符合条件且使用 Pro、Max、Ultra 或 Team 套餐的 Claude Duet 用户每周可获得 $500 推广额度，累计最高 $3,500；未用完的额度在每周重置时失效，最后一周额度有效期至 2027 年 1 月 8 日 23:59（太平洋时间）。Team 试用不适用。",
+    "risk": "需付费 Pro、Max、Ultra 或 Team 套餐，仅限支持地区的部分账号，2027 年 1 月 8 日结束",
+    "officialUrl": "https://support.claude.com/en/articles/18518702-claude-duet-promotional-credit",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-01-08",
+    "gated": true,
+    "tags": [
+      "需绑卡",
+      "限时"
+    ],
+    "logo": "/logos2/offer_claude.png",
+    "creditUsd": 3500
+  },
+  {
+    "id": "aws-activate",
+    "provider": "AWS Activate",
+    "product": "Startup credits",
+    "owner": "Amazon",
+    "type": "signup-credit",
+    "badge": "创业公司额度",
+    "summary": "自筹资金创业公司最高 $5,000，融资创业公司最高 $200,000",
+    "detail": "Activate Founders 面向自筹资金或 bootstrap 的创业公司，起始 $1,000 额度，部分参与者最高可获 $5,000；Activate Portfolio 面向 Pre-Series B 创业公司，凭加速器、天使投资人或 VC 等 Activate Provider 提供的 Organization ID 申请，最高 $200,000。",
+    "risk": "需通过创业公司资格审核，Portfolio 档需 Activate Provider Org ID",
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/aws_amazon_com.png",
+    "creditUsd": 200000
+  },
+  {
+    "id": "google-for-startups",
+    "provider": "Google for Startups",
+    "product": "Cloud Program",
+    "owner": "Google",
+    "type": "signup-credit",
+    "badge": "创业公司额度",
+    "summary": "早期创业公司最高 $2,000，AI 优先的融资创业公司最高 $350,000",
+    "detail": "Start 档面向已有可用 MVP 的早期创业公司，提供最高 $2,000 Google Cloud 额度，有效期一年；Scale 档面向有可验证 Pre-Seed 至 Series A 融资的创业公司，最高 $200,000，AI 优先创业公司最高 $350,000。",
+    "risk": "需通过创业公司资格审核，Scale 档需可验证融资",
+    "officialUrl": "https://cloud.google.com/startup",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/offer_googlecloud.png",
+    "creditUsd": 350000
+  },
+  {
+    "id": "microsoft-startups",
+    "provider": "Microsoft for Startups",
+    "product": "Startup credits",
+    "owner": "Microsoft",
+    "type": "signup-credit",
+    "badge": "创业公司额度",
+    "summary": "符合资格的创业公司最高可获 $150,000 Azure 创业额度",
+    "detail": "Microsoft for Startups 为符合资格的创业公司提供最高 $150,000 Azure 创业额度，用于构建、测试与扩展，并附带 Foundry 模型测试、GitHub 到 Azure 的 CI/CD 工具以及 Microsoft Commercial Marketplace 的上市支持。",
+    "risk": "需通过创业公司资格审核，额度随 Azure 使用阶段逐步解锁",
+    "officialUrl": "https://www.microsoft.com/en-us/startups",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/offer_azure.png",
+    "creditUsd": 150000
+  },
+  {
+    "id": "cloudflare-startups",
+    "provider": "Cloudflare for Startups",
+    "product": "Startup Program",
+    "owner": "Cloudflare",
+    "type": "signup-credit",
+    "badge": "创业公司额度",
+    "summary": "最高 $350,000 额度，分 $10k、$100k、$350k 三档",
+    "detail": "Cloudflare for Startups 为早期创业公司提供一年期额度：融资不足 $100 万的自筹公司 $10k，融资不足 $500 万的已融资公司 $100k，融资 $500 万以上且有合作机构背书的公司 $350k。",
+    "risk": "需通过创业公司资格审核，高档位需要融资与合作机构背书",
+    "officialUrl": "https://www.cloudflare.com/startups/",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/offer_cloudflare.png",
+    "creditUsd": 350000
+  },
+  {
+    "id": "together-build",
+    "provider": "Together AI",
+    "product": "Startup Accelerator",
+    "owner": "Together AI",
+    "type": "signup-credit",
+    "badge": "创业公司额度",
+    "summary": "Build 档最高 $15K、Scale 档 $30K、Grow 档 $50K",
+    "detail": "面向筛选入选创业公司的 Startup Accelerator：融资不超过 $500 万最高 $15K 平台额度，融资 $500 万至 $1000 万最高 $30K，融资超过 $1000 万最高 $50K，并附带驻场工程支持；额度不适用于 Reserved GPU Clusters。",
+    "risk": "需申请并入选，额度不适用于 Reserved GPU Clusters",
+    "officialUrl": "https://www.together.ai/startup-accelerator",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/Together_AI.png",
+    "creditUsd": 50000
+  },
+  {
+    "id": "alibaba-ai-catalyst",
+    "provider": "Alibaba Cloud AI Catalyst",
+    "product": "AI Catalyst Program",
+    "owner": "Alibaba Cloud",
+    "type": "signup-credit",
+    "badge": "创业公司 Token 与额度",
+    "summary": "最高 20 亿 Model Studio 免费 Token，外加最高 $120k 云额度",
+    "detail": "Alibaba Cloud AI Catalyst 计划为创业公司提供最高 20 亿免费 Model Studio Token、最高 $120k 云额度支持、POC 代金券与 1 对 1 技术咨询。",
+    "risk": "需提交创业公司申请并通过审核",
+    "officialUrl": "https://www.alibabacloud.com/en/startup/ai",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/alibabacloud_com.png",
+    "tokens": 2000000000,
+    "tokenLabel": "20 亿 Token",
+    "creditUsd": 120000
+  },
+  {
+    "id": "llm7-free",
+    "provider": "LLM7.io",
+    "product": "免费 LLM API",
+    "owner": "LLM7.io",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "OpenAI 兼容免费 API，每分钟 10 次，带 Token 每分钟 40 次",
+    "detail": "LLM7.io 为开源模型提供 OpenAI 兼容免费接口，无 Key 时约每分钟 10 次，使用免费 Token 可提升到每分钟 40 次；限额与可用模型以官网为准。",
+    "risk": "公平使用限制，可用模型可能变化",
+    "officialUrl": "https://llm7.io/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/llm7_io.webp"
+  },
+  {
+    "id": "agentrouter-credits",
+    "provider": "AgentRouter",
+    "product": "编程 API 额度",
+    "owner": "AgentRouter",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "每日签到送 $25 额度，邀请再送 $50",
+    "detail": "第三方中转站：每天退出后重新登录可领 $25 额度，受邀新账号另得 $50；热门模型每日分批放量，可能出现额度售罄。",
+    "risk": "第三方中转，热门模型每日额度可能售罄",
+    "officialUrl": "https://agentrouter.org/",
+    "verifiedAt": "2026-12-30",
+    "creditUsd": 25,
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日",
+      "API",
+      "邀请"
+    ],
+    "logo": null
+  },
+  {
+    "id": "voyage-free-tokens",
+    "provider": "Voyage AI",
+    "product": "嵌入与重排 API",
+    "owner": "MongoDB",
+    "type": "signup-credit",
+    "badge": "免费 Token 额度",
+    "summary": "当前嵌入与重排模型每账号前 2 亿 Token 免费",
+    "detail": "voyage-4-large、voyage-4、voyage-4-lite、voyage-context-4、voyage-code-4 及重排模型每账号前 2 亿 Token 免费；金融与法律专用模型各含 5000 万免费 Token。",
+    "risk": "仅限嵌入与重排使用，Batch API 不适用",
+    "officialUrl": "https://docs.voyageai.com/docs/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/voyageai_com.svg",
+    "tokens": 200000000,
+    "tokenLabel": "2 亿 Token"
+  },
+  {
+    "id": "scaledown-free",
+    "provider": "ScaleDown",
+    "product": "约束解码 API",
+    "owner": "ScaleDown",
+    "type": "api-trial",
+    "badge": "限时免费 API",
+    "summary": "12 月全月无限免费调用，另送 5000 万起始 Token",
+    "detail": "Classify、Extract、Toolcall、Summarize、Compress 五个约束解码模型在 2026-12-31 前全部 $0 不限量调用；新账号另送 5000 万免费 Token，无需绑卡。",
+    "risk": "活动截至 2026-12-31，仅限任务型模型",
+    "officialUrl": "https://www.scaledown.ai/pricing/",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2026-12-31",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API",
+      "限时",
+      "不限量"
+    ],
+    "logo": "/logos2/scaledown_ai.webp",
+    "tokens": 50000000,
+    "tokenLabel": "5000 万 Token"
+  },
+  {
+    "id": "google-ai-studio-free",
+    "provider": "Google AI Studio",
+    "product": "Gemini Developer API",
+    "owner": "Google",
+    "type": "daily-token",
+    "badge": "每日免费额度",
+    "summary": "免费层按项目与模型提供每日 Token",
+    "detail": "免费层设 RPM、TPM 与 RPD 限额，按太平洋时间午夜重置；实验模型可能没有免费层。",
+    "risk": "按太平洋时间午夜重置",
+    "officialUrl": "https://aistudio.google.com/",
+    "verifiedAt": "2026-12-30",
+    "hot": 5,
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日",
+      "API"
+    ],
+    "logo": "/logos2/offer_aistudio.png"
+  },
+  {
+    "id": "groq-free-plan",
+    "provider": "Groq Cloud",
+    "product": "Free Plan",
+    "owner": "Groq",
+    "type": "daily-token",
+    "badge": "每日免费额度",
+    "summary": "免费计划按模型给每日请求与 Token 限额",
+    "detail": "免费计划示例：gpt-oss-20b 为 1,000 次/日、200K Tokens/日（30 RPM、8K TPM）；其他模型额度以控制台为准。",
+    "risk": "示例额度以控制台为准",
+    "officialUrl": "https://console.groq.com/",
+    "verifiedAt": "2026-12-30",
+    "hot": 9,
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日",
+      "API"
+    ],
+    "logo": "/logos2/offer_groq.png"
+  },
+  {
+    "id": "cloudflare-daily",
+    "provider": "Cloudflare",
+    "product": "Workers AI",
+    "owner": "Cloudflare",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "免费计划每日提供 10,000 Neurons",
+    "detail": "每天 00:00 UTC 重置；超出后免费版停止调用，新旗舰模型可能要求付费或预付 Credits。",
+    "risk": "每天 00:00 UTC 重置",
+    "officialUrl": "https://developers.cloudflare.com/workers-ai/",
+    "verifiedAt": "2026-12-30",
+    "hot": 11,
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日",
+      "API"
+    ],
+    "logo": "/logos2/offer_cloudflare.png"
+  },
+  {
+    "id": "openrouter-free-models",
+    "provider": "OpenRouter",
+    "product": "Free Models",
+    "owner": "OpenRouter",
+    "type": "daily-credits",
+    "badge": "每日免费次数",
+    "summary": "免费模型每日 50 次，达标后每日 1,000 次",
+    "detail": "仅适用标注 :free 的模型；累计充值低于 10 credits 为 50 次/日，达到后为 1,000 次/日，按 UTC 日计算。",
+    "risk": "仅适用标注 :free 的模型",
+    "officialUrl": "https://openrouter.ai/",
+    "verifiedAt": "2026-12-30",
+    "hot": 10,
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日",
+      "API"
+    ],
+    "logo": "/logos2/offer_openrouter.png"
+  },
+  {
+    "id": "sambanova-free",
+    "provider": "SambaNova Cloud",
+    "product": "Free Tier",
+    "owner": "SambaNova",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "不绑卡即可使用带每日限额的免费层",
+    "detail": "部分 Preview 模型示例为 20 RPM、20 次/日、200K Tokens/日；模型可随时增删。",
+    "risk": "部分 Preview 模型有每日限额",
+    "officialUrl": "https://cloud.sambanova.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日",
+      "API"
+    ],
+    "logo": "/logos2/offer_sambanova.png"
+  },
+  {
+    "id": "github-copilot-free",
+    "provider": "GitHub",
+    "product": "Copilot Free",
+    "owner": "Microsoft",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "每月 2,000 次代码补全与 AI Credits 额度",
+    "detail": "每月 1 日 00:00 UTC 重置；仅限个人免费计划与自动选择的入门模型，Chat 与 Agent 会消耗 AI Credits。",
+    "risk": "仅限个人免费计划",
+    "officialUrl": "https://github.com/features/copilot",
+    "verifiedAt": "2026-12-30",
+    "hot": 12,
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每月"
+    ],
+    "logo": "/logos2/offer_githubcopilot.png"
+  },
+  {
+    "id": "cohere-trial",
+    "provider": "Cohere",
+    "product": "Trial API Key",
+    "owner": "Cohere",
+    "type": "monthly-credits",
+    "badge": "新用户试用",
+    "summary": "注册即得试用 Key，每月 1,000 次 API 调用",
+    "detail": "仅用于评估，不支持生产或商业用途；多数 Chat 模型限 20 次/分钟，模型范围可能调整。",
+    "risk": "仅用于评估，不支持商用",
+    "officialUrl": "https://dashboard.cohere.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "每月",
+      "API"
+    ],
+    "logo": "/logos2/offer_cohere.png"
+  },
+  {
+    "id": "nvidia-nim-trial",
+    "provider": "NVIDIA",
+    "product": "NIM Build",
+    "owner": "NVIDIA",
+    "type": "api-trial",
+    "badge": "免费 API 试用",
+    "summary": "登录后可免费试用 NIM 模型 API",
+    "detail": "无需信用卡，面向开发体验；官方未公布固定每日限额，以 Build 页面与控制台为准。",
+    "risk": "无需信用卡",
+    "officialUrl": "https://build.nvidia.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/offer_nvidia.png"
+  },
+  {
+    "id": "cerebras-credit",
+    "provider": "Cerebras Cloud",
+    "product": "New Account Credits",
+    "owner": "Cerebras",
+    "type": "signup-credit",
+    "badge": "新用户送额度",
+    "summary": "新账号验证支付方式后赠 5 美元推理额度",
+    "detail": "30 天内有效，无永久免费层；支付验证与活动条款可能调整。",
+    "risk": "需验证支付方式，30 天内有效",
+    "officialUrl": "https://cloud.cerebras.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "需绑卡",
+      "新用户"
+    ],
+    "logo": "/logos2/offer_cerebras.png",
+    "creditUsd": 5
+  },
+  {
+    "id": "google-cloud-trial",
+    "provider": "Google Cloud",
+    "product": "Free Trial",
+    "owner": "Google",
+    "type": "signup-credit",
+    "badge": "新用户试用金",
+    "summary": "新客户可获 300 美元、90 天试用额度",
+    "detail": "仅限新客与适用地区；升级前不自动收费，另可叠加部分产品永久月免费额度。",
+    "risk": "需绑定支付方式，仅限新客",
+    "officialUrl": "https://cloud.google.com/free",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "需绑卡",
+      "新用户"
+    ],
+    "logo": "/logos2/offer_googlecloud.png",
+    "creditUsd": 300
+  },
+  {
+    "id": "azure-free-account",
+    "provider": "Microsoft Azure",
+    "product": "Free Account",
+    "owner": "Microsoft",
+    "type": "signup-credit",
+    "badge": "新用户试用金",
+    "summary": "新客户可获 200 美元、30 天试用额度",
+    "detail": "每个新客户限一次，部分地区权益不同；另含 12 个月常用服务与永久免费服务额度。",
+    "risk": "需绑定支付方式，仅限新客",
+    "officialUrl": "https://azure.microsoft.com/en-us/pricing/free-services/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "需绑卡",
+      "新用户"
+    ],
+    "logo": "/logos2/offer_azure.png",
+    "creditUsd": 200
+  },
+  {
+    "id": "mistral-vibe-free",
+    "provider": "Mistral",
+    "product": "Le Chat / Vibe Free",
+    "owner": "Mistral AI",
+    "type": "free-chat",
+    "badge": "免费对话",
+    "summary": "消费端 Free 模式含有限消息与基础生图",
+    "detail": "消息、搜索、编码会话与图像生成均受动态限流；不含免费 API，API 调用需另行购买。",
+    "risk": "不含免费 API",
+    "officialUrl": "https://chat.mistral.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "免费对话"
+    ],
+    "logo": "/logos2/offer_lechat.png"
+  },
+  {
+    "id": "chatgpt-free",
+    "provider": "ChatGPT",
+    "product": "Free",
+    "owner": "OpenAI",
+    "type": "free-chat",
+    "badge": "免费对话",
+    "summary": "免费套餐含文本对话与限额多模态功能",
+    "detail": "上传、图像、语音与高级模型均有动态限制；具体能力和额度随官方套餐页调整。",
+    "risk": "高级模型与多模态有动态限制",
+    "officialUrl": "https://chatgpt.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "免费对话"
+    ],
+    "logo": "/logos2/offer_chatgpt.png"
+  },
+  {
+    "id": "claude-free",
+    "provider": "Claude",
+    "product": "Free",
+    "owner": "Anthropic",
+    "type": "free-chat",
+    "badge": "免费对话",
+    "summary": "每天可进行限额的基础对话",
+    "detail": "按约每 5 小时与每周动态重置，没有固定消息数；限额取决于模型、对话长度与复杂度。",
+    "risk": "按约每 5 小时与每周动态重置",
+    "officialUrl": "https://claude.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "免费对话"
+    ],
+    "logo": "/logos2/offer_claude.png"
+  },
+  {
+    "id": "gemini-app-free",
+    "provider": "Google Gemini",
+    "product": "Free",
+    "owner": "Google",
+    "type": "free-chat",
+    "badge": "免费对话",
+    "summary": "免费层含问答、图像与有限 Deep Research",
+    "detail": "使用上限会随地区、语言与设备不同，且与 Gemini API 免费层分开计算。",
+    "risk": "与 Gemini API 免费层分开计算",
+    "officialUrl": "https://gemini.google.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "免费对话"
+    ],
+    "logo": "/logos2/offer_gemini.png"
+  },
+  {
+    "id": "zai-free-chat",
+    "provider": "Z.ai",
+    "product": "GLM 对话",
+    "owner": "智谱 AI",
+    "type": "free-chat",
+    "badge": "免费对话",
+    "summary": "GLM 模型网页对话可免费使用",
+    "detail": "；登录后的功能开关、文件上传与高级能力限制以官方页面为准。",
+    "risk": "高级能力限制以官方页面为准",
+    "officialUrl": "https://chat.z.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "免费对话"
+    ],
+    "logo": "/logos2/offer_zhipuplatform.png"
+  },
+  {
+    "id": "manus-free",
+    "provider": "Manus",
+    "product": "Free Plan",
+    "owner": "Manus",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "每日刷新 300 积分",
+    "detail": "官方帮助中心写明 Free 方案每天提供 300 积分用于快速回答，支持 1 个并发任务；每日积分仅限 Manus 2.0 lite 并有月消耗上限。",
+    "risk": "每日积分仅限 Manus 2.0 lite",
+    "officialUrl": "https://manus.im/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日"
+    ],
+    "logo": "/logos2/offer_manus_free.png"
+  },
+  {
+    "id": "vercel-gateway-free",
+    "provider": "Vercel AI Gateway",
+    "product": "Free Users",
+    "owner": "Vercel",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "每 30 天送 5 美元模型额度",
+    "detail": "官方 FAQ 明确未付费用户每 30 天获得 5 美元 Gateway 额度，可用数百款文本、图像与视频模型；首次付费后停止发放。",
+    "risk": "首次付费后停止发放",
+    "officialUrl": "https://vercel.com/ai-gateway",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每月",
+      "API"
+    ],
+    "logo": "/logos2/offer_vercel_gateway_free.png",
+    "creditUsd": 5
+  },
+  {
+    "id": "qoder-free",
+    "provider": "Qoder",
+    "product": "Free Plan",
+    "owner": "阿里巴巴",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "试用送 300 Credits",
+    "detail": "官方定价页显示 Free 计划包含 2 周 Pro 试用与 300 Credits，另有基础消息限额与 BYOK；按代理、对话和知识引擎任务消耗。",
+    "risk": "含 2 周 Pro 试用",
+    "officialUrl": "https://qoder.com/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每月",
+      "新用户"
+    ],
+    "logo": "/logos2/offer_qoder_free.png"
+  },
+  {
+    "id": "elevenlabs-free",
+    "provider": "ElevenLabs",
+    "product": "Free Plan",
+    "owner": "ElevenLabs",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "每月送 10,000 Credits",
+    "detail": "官方定价页写明 Free 方案每月 10,000 Credits，覆盖语音、转写、音效、设计等项目；部分功能与商用能力需升级。",
+    "risk": "部分功能需升级",
+    "officialUrl": "https://elevenlabs.io/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每月"
+    ],
+    "logo": "/logos2/offer_elevenlabs_free.png"
+  },
+  {
+    "id": "novita-signup",
+    "provider": "Novita AI",
+    "product": "Referral Program",
+    "owner": "Novita AI",
+    "type": "signup-credit",
+    "badge": "新用户试用金",
+    "summary": "邀请双边得 10 美元额度",
+    "detail": "官方活动页称受邀注册并验证 GitHub 后双方各得 10 美元 LLM API 额度，单人最高 500 美元；券 90 天过期且受速率限制。",
+    "risk": "需受邀注册并验证 GitHub",
+    "officialUrl": "https://novita.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "邀请"
+    ],
+    "logo": "/logos2/offer_novita_signup.png",
+    "creditUsd": 10
+  },
+  {
+    "id": "stability-signup",
+    "provider": "Stability AI",
+    "product": "Platform API",
+    "owner": "Stability AI",
+    "type": "signup-credit",
+    "badge": "新用户试用金",
+    "summary": "新账号送 25 免费 Credits",
+    "detail": "官方快速开始与平台文档显示新账号可获 25 个免费 Credits，1 Credit 约 0.01 美元；用于 Stable Image 与 Stable Audio 等模型。",
+    "risk": "1 Credit 约 0.01 美元",
+    "officialUrl": "https://platform.stability.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "新用户"
+    ],
+    "logo": "/logos2/offer_stability_signup.png"
+  },
+  {
+    "id": "replicate-free",
+    "provider": "Replicate",
+    "product": "Try for Free",
+    "owner": "Replicate",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "精选模型可先免费试用",
+    "detail": "官方账单文档写明可在精选集合免费运行模型，超过后需开通计费购买 Credits；具体次数未公开，商用前应确认模型页提示。",
+    "risk": "超出后需购买 Credits",
+    "officialUrl": "https://replicate.com/collections/try-for-free",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "API"
+    ],
+    "logo": "/logos2/offer_replicate_free.png"
+  },
+  {
+    "id": "pollinations-free",
+    "provider": "Pollinations AI",
+    "product": "Classic Free API",
+    "owner": "Pollinations AI",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "无 Key 免费图像与文本接口",
+    "detail": "官方 API 文档保留 Classic Free API：图像每 IP 45 秒一次并限 768x768 面积；文本每 IP 45 秒一次、每日最多 100 条。",
+    "risk": "匿名限流，每 IP 45 秒一次",
+    "officialUrl": "https://pollinations.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/offer_pollinations_free.png"
+  },
+  {
+    "id": "openai-sharing-tokens",
+    "provider": "OpenAI",
+    "product": "Data Sharing Tokens",
+    "owner": "OpenAI",
+    "type": "daily-token",
+    "badge": "每日领 Token",
+    "summary": "共享流量可领每日免费 Token",
+    "detail": "数据共享计划按账户层级发放每日免费 Token：Launch / Grow 层大型模型 100 万、小型模型 1000 万，Build 层 25 万与 250 万；需自愿共享输入输出。",
+    "risk": "需自愿共享输入输出",
+    "officialUrl": "https://platform.openai.com/settings/organization/data-controls/sharing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日"
+    ],
+    "logo": "/logos2/offer_openai_sharing_tokens.png"
+  },
+  {
+    "id": "minimax-agent-free",
+    "provider": "MiniMax Agent",
+    "product": "Free Trial",
+    "owner": "MiniMax",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "新用户送 1000 积分试用",
+    "detail": "官方发布与财经媒体报道 MiniMax Agent 曾为新用户提供 1000 积分，可体验多步研究与多模态任务；消耗规则与当前促销以官网为准。",
+    "risk": "促销以官网为准",
+    "officialUrl": "https://agent.minimax.io/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "新用户"
+    ],
+    "logo": "/logos2/offer_minimax_agent_free.png"
+  },
+  {
+    "id": "lmarena-free-chat",
+    "provider": "LMArena",
+    "product": "Beta",
+    "owner": "LMArena",
+    "type": "free-chat",
+    "badge": "免费对话",
+    "summary": "多模型免费对比对话",
+    "detail": "官方 README 说明可在 lmarena.ai 与最佳 AI 模型免费对话并查看排行榜；Battle 与 Direct 模式适合测试前沿模型。",
+    "risk": "Battle 与 Direct 模式",
+    "officialUrl": "https://lmarena.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "免费对话"
+    ],
+    "logo": "/logos2/offer_lmarena_free_chat.png"
+  },
+  {
+    "id": "meta-free-chat",
+    "provider": "Meta AI",
+    "product": "Assistant",
+    "owner": "Meta",
+    "type": "free-chat",
+    "badge": "免费对话",
+    "summary": "官方助手免费聊天与生图",
+    "detail": "Meta 官方公告与帮助中心显示 Meta AI 可在官网及应用中免费问答、生成图像并跨 Facebook、Instagram、WhatsApp 使用。",
+    "risk": "跨 Facebook、Instagram、WhatsApp",
+    "officialUrl": "https://www.meta.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "免费对话"
+    ],
+    "logo": "/logos2/offer_meta_free_chat.png"
+  },
+  {
+    "id": "google-flow-daily",
+    "provider": "Google Flow",
+    "product": "Flow Credits",
+    "owner": "Google",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "每日 50 Flow credits，可生成视频与图像",
+    "detail": "官方帮助中心写明无论是否订阅每天均获 50 Flow credits；高峰时段非订阅用户可能无法生成视频，仍可使用图像与 Flow Agent。",
+    "risk": "高峰时段非订阅用户可能无法生成视频",
+    "officialUrl": "https://flow.google.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日"
+    ],
+    "logo": "/logos2/labs_google.png"
+  },
+  {
+    "id": "suno-free-daily",
+    "provider": "Suno",
+    "product": "Free Plan",
+    "owner": "Suno",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "免费版每日 50 credits，可生成约 10 首歌",
+    "detail": "官方定价页写明 Free 计划每天补充 50 song credits，仅限免费模型与标准功能，不含商用授权与下载。",
+    "risk": "不含商用授权与下载",
+    "officialUrl": "https://suno.com/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日"
+    ],
+    "logo": "/logos2/suno_com.webp"
+  },
+  {
+    "id": "lovable-free-daily",
+    "provider": "Lovable",
+    "product": "Free Plan",
+    "owner": "Lovable",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "免费版每日 5 个 build credits，每月上限 30",
+    "detail": "官方定价与文档写明 Free 计划每日发放 5 个 build credits，每月最多 30 个，另含每月 20 个 Cloud credits 与每日对话额度。",
+    "risk": "每月上限 30 credits",
+    "officialUrl": "https://lovable.dev/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日"
+    ],
+    "logo": "/logos2/lovable_dev.webp"
+  },
+  {
+    "id": "meta-muse-free",
+    "provider": "Meta Muse",
+    "product": "邀请码礼包",
+    "owner": "Meta",
+    "type": "signup-credit",
+    "badge": "新用户送 Token",
+    "summary": "邀请码双方各得 10 亿代币，永不过期",
+    "detail": "免费版每周有额度；新用户加入后 48 小时内在「设置 → 兑换邀请码」输入有效邀请码，邀请人与受邀者各得 10 亿 Muse 代币，永不过期，每人限兑一次。",
+    "risk": "需在加入后 48 小时内兑换邀请码",
+    "officialUrl": "https://muse.ai/",
+    "verifiedAt": "2026-12-30",
+    "hot": 1,
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "邀请"
+    ],
+    "logo": "/logos2/meta_ai.png",
+    "tokens": 1000000000,
+    "tokenLabel": "10 亿 Token"
+  },
+  {
+    "id": "capy-free",
+    "provider": "Capy",
+    "product": "Free 免费档",
+    "owner": "Scrapybara",
+    "type": "api-trial",
+    "badge": "免费不限量",
+    "summary": "免费档 4 个模型不限量使用",
+    "detail": "免费档 0 美元免绑卡，4 个模型不限量使用：DeepSeek V4.1 Flash 1214（默认，支持图片输入与推理档位）、DeepSeek V4.1 Flash 1017、GLM-5.3-Flash、Particle-1；每月另含 100 次 Review 额度。Particle-1 全球可用，其余三款限美国、加拿大、英国、澳大利亚的网页与桌面端，带广告卡片。",
+    "risk": "DeepSeek 与 GLM 三款限 4 国，Particle-1 全球可用",
+    "officialUrl": "https://capy.ai/free",
+    "verifiedAt": "2026-12-30",
+    "hot": 2,
+    "tags": [
+      "免绑卡",
+      "不限量"
+    ],
+    "logo": "/logos2/offer_capy.svg",
+    "tokenLabel": "不限量"
+  },
+  {
+    "id": "freecode-free",
+    "provider": "FreeCode",
+    "product": "freecode.sh",
+    "owner": "FreeCode",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "免费 AI 编程 Agent，内置 DeepSeek 4.1 与 Gemini 3.8 Flash",
+    "detail": "免费 AI 编程 Agent，无需 API Key、订阅或绑卡；默认 DeepSeek 4.1 10-17，另有 Gemini 3.8 Flash 等模型。登录后按每日额度使用，首次请求起 24 小时窗口，游客可试用 3 条提示词，云端项目每天 8 小时；界面有赞助卡片，数据授权可在设置中关闭。",
+    "risk": "每日额度按首次请求起 24 小时重置",
+    "officialUrl": "https://freecode.sh/",
+    "verifiedAt": "2026-12-30",
+    "hot": 3,
+    "tags": [
+      "免绑卡",
+      "每日"
+    ],
+    "logo": "/logos2/offer_freecode.svg"
+  },
+  {
+    "id": "freebuff-free",
+    "provider": "Freebuff",
+    "product": "免费编程 Agent",
+    "owner": "Codebuff",
+    "type": "api-trial",
+    "badge": "免费不限量",
+    "summary": "广告支持的免费编程 Agent，DeepSeek V4.1 Flash 不限量",
+    "detail": "广告支持的免费编程 Agent，无需 API Key、绑卡或月费；内置 DeepSeek V4.1 Flash（1M 上下文）、Solar Pro 4、Solar Mini 4.5 等模型，覆盖桌面端、网页、CLI 与移动端；高频使用触发日限额后会降级到轻量模型。",
+    "risk": "广告支持，高频使用会降级轻量模型",
+    "officialUrl": "https://freebuff.com/",
+    "verifiedAt": "2026-12-30",
+    "hot": 4,
+    "tags": [
+      "免绑卡",
+      "不限量"
+    ],
+    "logo": "/logos2/offer_freebuff.png",
+    "tokenLabel": "不限量"
+  },
+  {
+    "id": "tokenharbor-free",
+    "provider": "Token Harbor",
+    "product": "Free",
+    "owner": "Token Harbor",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "免费额度按 7 天滚动重置",
+    "detail": "官方定价页写明 Free 计划提供免费额度并按 7 天滚动周期重置，可调用 DeepSeek V4.1 Flash、MiMo V2.6 Flash 等促销模型，无需绑卡。",
+    "risk": "按 7 天滚动重置",
+    "officialUrl": "https://tokenharbor.ai/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/token_harbor.svg"
+  },
+  {
+    "id": "hf-zerogpu-daily",
+    "provider": "Hugging Face",
+    "product": "ZeroGPU",
+    "owner": "Hugging Face",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "免费账号每日可用 ZeroGPU 额度",
+    "detail": "官方文档写明 ZeroGPU Spaces 对所有用户免费开放，免费账号有每日 GPU 配额，PRO 用户额度为 8 倍并享更高队列优先级。",
+    "risk": "免费账号每日配额",
+    "officialUrl": "https://huggingface.co/docs/hub/spaces-zerogpu",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日"
+    ],
+    "logo": "/logos2/huggingface_co.webp"
+  },
+  {
+    "id": "modal-starter-credit",
+    "provider": "Modal",
+    "product": "Starter",
+    "owner": "Modal",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "Starter 计划每月含 30 美元计算额度",
+    "detail": "官方定价页 FAQ 写明 Starter 计划无月费，每月包含 30 美元的 GPU、CPU 与内存计算额度，超出后按用量计费。",
+    "risk": "超出后按用量计费",
+    "officialUrl": "https://modal.com/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "每月",
+      "API"
+    ],
+    "logo": "/logos2/modal.svg",
+    "creditUsd": 30
+  },
+  {
+    "id": "amd-ai-developer",
+    "provider": "AMD AI Developer Program",
+    "product": "Token Factory",
+    "owner": "AMD",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "免费调用 10 余款开源模型",
+    "detail": "加入 AI Developer Program 可免费调用 10 余款开源模型，按每日点数计额度；具体模型与点数以官网为准。",
+    "risk": "按每日点数计额度",
+    "officialUrl": "https://developer.amd.com/ai-developer-program/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/offer_amd.svg"
+  },
+  {
+    "id": "opencode-zen-free",
+    "provider": "OpenCode Zen",
+    "product": "限时免费模型",
+    "owner": "OpenCode",
+    "type": "api-trial",
+    "badge": "限时免费 API",
+    "summary": "11 款限时免费模型",
+    "detail": "当前提供 11 款限时免费模型，含 DeepSeek V4.1 Flash 1214 Free 等；免费名单与期限以页面为准。",
+    "risk": "限时免费，名单以页面为准",
+    "officialUrl": "https://opencode.ai/zen",
+    "verifiedAt": "2026-12-30",
+    "hot": 6,
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API",
+      "限时"
+    ],
+    "logo": "/logos2/offer_opencode.svg"
+  },
+  {
+    "id": "kilo-free-models",
+    "provider": "Kilo Code",
+    "product": "免费模型",
+    "owner": "Kilo Code",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "16 款免费模型可用",
+    "detail": "提供 16 款免费模型用于编程任务；可用模型与限额以官网为准。",
+    "risk": "可用模型与限额以官网为准",
+    "officialUrl": "https://kilo.ai/",
+    "verifiedAt": "2026-12-30",
+    "hot": 8,
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/offer_kilo.ico"
+  },
+  {
+    "id": "verdent-free",
+    "provider": "Verdent AI",
+    "product": "免费模型",
+    "owner": "Verdent AI",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "两款模型免费，5 小时滚动限额",
+    "detail": "两款模型可免费使用，按 5 小时与每周滚动限额；具体模型与额度以官网为准。",
+    "risk": "5 小时与每周滚动限额",
+    "officialUrl": "https://www.verdent.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/offer_verdent.ico"
+  },
+  {
+    "id": "inferaft-daily",
+    "provider": "Inferaft",
+    "product": "免费模型",
+    "owner": "Inferaft",
+    "type": "daily-token",
+    "badge": "每日免费额度",
+    "summary": "每天 500 万 Token 免费",
+    "detail": "每天提供 500 万 Token 免费额度，可用于 DeepSeek V4.1 Flash 1214 等模型，活动至 2027-03-30。",
+    "risk": "活动至 2027-03-30",
+    "officialUrl": "https://inferaft.com/pricing",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-03-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日",
+      "限时"
+    ],
+    "logo": "/logos2/offer_inferaft.svg",
+    "tokens": 5000000,
+    "tokenLabel": "每天 500 万 Token"
+  },
+  {
+    "id": "sybil-free",
+    "provider": "Sybil",
+    "product": "全模型免费",
+    "owner": "Sybil",
+    "type": "api-trial",
+    "badge": "限时免费 API",
+    "summary": "108 个模型免费至 2027-01-01",
+    "detail": "平台 108 个模型全部免费开放至 2027-01-01；以官网定价页为准。",
+    "risk": "免费至 2027-01-01",
+    "officialUrl": "https://sybil.com/pricing",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-01-01",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API",
+      "限时"
+    ],
+    "logo": "/logos2/offer_sybil.svg"
+  },
+  {
+    "id": "livekit-monthly",
+    "provider": "LiveKit",
+    "product": "Free",
+    "owner": "LiveKit",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "每月 2.50 美元推理额度",
+    "detail": "每月提供 2.50 美元推理额度，可用于实时语音与视频 AI；以官网为准。",
+    "risk": "以官网为准",
+    "officialUrl": "https://livekit.io/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每月",
+      "API"
+    ],
+    "logo": "/logos2/offer_livekit.svg",
+    "creditUsd": 2.5
+  },
+  {
+    "id": "fireworks-signup",
+    "provider": "Fireworks AI",
+    "product": "Serverless",
+    "owner": "Fireworks AI",
+    "type": "signup-credit",
+    "badge": "新用户试用金",
+    "summary": "新账号送 1 美元 Serverless 额度",
+    "detail": "新账号可获 1 美元 Serverless 试用额度；以控制台为准。",
+    "risk": "以控制台为准",
+    "officialUrl": "https://fireworks.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "新用户"
+    ],
+    "logo": "/logos2/offer_fireworks.png",
+    "creditUsd": 1
+  },
+  {
+    "id": "scaleway-free",
+    "provider": "Scaleway",
+    "product": "Generative APIs",
+    "owner": "Scaleway",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "100 万 Tokens 与 60 分钟 Whisper 免费",
+    "detail": "提供 1,000,000 tokens 与 60 分钟 Whisper 免费额度；以官网为准。",
+    "risk": "以官网为准",
+    "officialUrl": "https://www.scaleway.com/en/generative-apis/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "API"
+    ],
+    "logo": "/logos2/offer_scaleway.webp",
+    "tokens": 1000000,
+    "tokenLabel": "100 万 Token"
+  },
+  {
+    "id": "deepgram-signup",
+    "provider": "Deepgram",
+    "product": "Free Credits",
+    "owner": "Deepgram",
+    "type": "signup-credit",
+    "badge": "新用户试用金",
+    "summary": "注册送 200 美元免费额度",
+    "detail": "新账号注册可获 200 美元免费额度用于语音识别与合成；以官网为准。",
+    "risk": "以官网为准",
+    "officialUrl": "https://deepgram.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "新用户"
+    ],
+    "logo": "/logos2/offer_deepgram.png",
+    "creditUsd": 200
+  },
+  {
+    "id": "cartesia-monthly",
+    "provider": "Cartesia",
+    "product": "Free",
+    "owner": "Cartesia",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "每月 20,000 credits",
+    "detail": "每月提供 20,000 credits 用于语音合成与克隆；以官网为准。",
+    "risk": "以官网为准",
+    "officialUrl": "https://cartesia.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每月",
+      "API"
+    ],
+    "logo": "/logos2/offer_cartesia.png"
+  },
+  {
+    "id": "ibm-watsonx-lite",
+    "provider": "IBM watsonx",
+    "product": "Lite",
+    "owner": "IBM",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "Lite 计划每月 300,000 tokens",
+    "detail": "Lite 计划每月提供 300,000 tokens；以官网为准。",
+    "risk": "以官网为准",
+    "officialUrl": "https://www.ibm.com/products/watsonx-ai",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每月",
+      "API"
+    ],
+    "logo": "/logos2/offer_ibm.png",
+    "tokens": 300000,
+    "tokenLabel": "每月 30 万 Token"
+  },
+  {
+    "id": "ovhcloud-anonymous",
+    "provider": "OVHcloud AI Endpoints",
+    "product": "匿名免费调用",
+    "owner": "OVHcloud",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "匿名可免费调用，每 IP 每模型 2 RPM",
+    "detail": "无需注册即可匿名免费调用，限每 IP 每模型 2 RPM；以官网为准。",
+    "risk": "匿名限流，每 IP 每模型 2 RPM",
+    "officialUrl": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/offer_ovhcloud.svg"
+  },
+  {
+    "id": "zapier-trial",
+    "provider": "Zapier",
+    "product": "Professional 试用",
+    "owner": "Zapier",
+    "type": "api-trial",
+    "badge": "限时免费 API",
+    "summary": "免费账号登录得 14 天 Professional 与 1,000 Tasks",
+    "detail": "12.17 至 12.31 期间免费账号登录可获 14 天 Professional 试用与 1,000 Tasks；以官网为准。",
+    "risk": "活动截至 12-31",
+    "officialUrl": "https://zapier.com/",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2026-12-31",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "限时"
+    ],
+    "logo": "/logos2/offer_zapier.ico"
+  },
+  {
+    "id": "trae-free",
+    "provider": "TRAE",
+    "product": "免费档",
+    "owner": "字节跳动",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "免费档每月 500 积分",
+    "detail": "免费档每月提供 500 积分用于 AI 编程；以官网为准。",
+    "risk": "免费档每月 500 积分",
+    "officialUrl": "https://www.trae.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每月"
+    ],
+    "logo": "/logos2/offer_trae.png"
+  },
+  {
+    "id": "cline-free-models",
+    "provider": "Cline",
+    "product": "免费模型",
+    "owner": "Cline",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "不绑卡可免费调用 DeepSeek-V4.1-Flash 等",
+    "detail": "不绑卡即可免费调用 DeepSeek-V4.1-Flash 等模型；可用模型与限额以官网为准。",
+    "risk": "可用模型与限额以官网为准",
+    "officialUrl": "https://cline.bot/",
+    "verifiedAt": "2026-12-30",
+    "hot": 7,
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/offer_cline.png"
+  },
+  {
+    "id": "siliconflow-signup",
+    "provider": "SiliconFlow",
+    "product": "模型 API",
+    "owner": "硅基流动",
+    "type": "signup-credit",
+    "badge": "新用户 Token",
+    "summary": "注册送 14 元额度，约 2000 万 Token，小模型长期免费",
+    "detail": "新账号获赠 14 元额度（约 2000 万 Token），9B 以下小模型保持免费，但有单独的并发限制。",
+    "risk": "小模型有速率限制",
+    "officialUrl": "https://www.siliconflow.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/siliconflow_cn.png",
+    "tokens": 20000000,
+    "tokenLabel": "2000 万 Token"
+  },
+  {
+    "id": "alibaba-model-studio",
+    "provider": "Alibaba Cloud Model Studio",
+    "product": "通义千问 API",
+    "owner": "阿里云",
+    "type": "signup-credit",
+    "badge": "新用户 Token",
+    "summary": "每个 Qwen 模型 100 万免费 Token，有效期 90 天；仅限北京地域",
+    "detail": "每个 Qwen 模型在北京地域赠送 100 万免费 Token，有效期 90 天；按模型单独计量、不结转，不是一次到账的 7000 万以上。",
+    "risk": "仅限北京地域",
+    "officialUrl": "https://www.alibabacloud.com/en/product/modelstudio",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/offer_bailian.png",
+    "tokens": 1000000,
+    "tokenLabel": "每模型 100 万 Token"
+  },
+  {
+    "id": "volcengine-ark-free",
+    "provider": "Volcengine Ark",
+    "product": "豆包 API",
+    "owner": "字节跳动",
+    "type": "monthly-credits",
+    "badge": "每月免费额度",
+    "summary": "免费版每月赠送 5000 万 Token",
+    "detail": "免费版每月赠送 5000 万 Token，仅限豆包轻量模型，每个主体限领一次。",
+    "risk": "仅限豆包轻量模型",
+    "officialUrl": "https://www.volcengine.com/product/ark",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每月",
+      "API"
+    ],
+    "logo": "/logos2/offer_volcark.png",
+    "tokens": 50000000,
+    "tokenLabel": "每月 5000 万 Token"
+  },
+  {
+    "id": "zhipu-bigmodel-free",
+    "provider": "Zhipu AI BigModel",
+    "product": "GLM API",
+    "owner": "智谱 AI",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "GLM Flash 系列免费，注册另送新用户 Token 包",
+    "detail": "Flash 档 GLM 模型免费使用，有并发与 RPM 限制；注册用户还可领取新用户 Token 包。",
+    "risk": "免费模型有并发限制",
+    "officialUrl": "https://open.bigmodel.cn/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/智谱开放平台.png"
+  },
+  {
+    "id": "zai-free-api",
+    "provider": "Z.ai",
+    "product": "GLM API",
+    "owner": "智谱 AI",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "GLM Flash 系列免费，按模型限速",
+    "detail": "Z.ai 国际站提供免费的 Flash 档 GLM 模型，按模型限制速率。",
+    "risk": "免费模型有 RPM 限制",
+    "officialUrl": "https://z.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/z_ai.webp"
+  },
+  {
+    "id": "qiniu-ai-trial",
+    "provider": "Qiniu Cloud AI Inference",
+    "product": "AI 推理 API",
+    "owner": "七牛云",
+    "type": "signup-credit",
+    "badge": "新用户 Token",
+    "summary": "首次使用推理送 300 万共享 Token",
+    "detail": "完成首次计费调用后约 1 小时发放试用包。",
+    "risk": "首次计费调用后发放",
+    "officialUrl": "https://www.qiniu.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/qiniu_com.ico",
+    "tokens": 3000000,
+    "tokenLabel": "300 万 Token"
+  },
+  {
+    "id": "baidu-qianfan-free",
+    "provider": "Baidu AI Cloud Qianfan",
+    "product": "文心 API",
+    "owner": "百度",
+    "type": "signup-credit",
+    "badge": "新用户 Token",
+    "summary": "多个 ERNIE Turbo 模型各送 100 万 Token，有效期 3 个月",
+    "detail": "免费额度仅覆盖指定 ERNIE Turbo 模型的在线推理，不含批量任务。",
+    "risk": "有效期 3 个月",
+    "officialUrl": "https://cloud.baidu.com/product/wenxinworkshop",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/offer_qianfan.png",
+    "tokens": 4000000,
+    "tokenLabel": "400 万+ Token"
+  },
+  {
+    "id": "deepseek-platform-trial",
+    "provider": "DeepSeek Platform",
+    "product": "DeepSeek API",
+    "owner": "DeepSeek",
+    "type": "signup-credit",
+    "badge": "新用户试用",
+    "summary": "新账号赠送试用 Token，没有每日免费重置",
+    "detail": "新账号获赠试用 Token，用完后按账户余额计费。",
+    "risk": "没有每日免费重置",
+    "officialUrl": "https://platform.deepseek.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/offer_deepseek.png"
+  },
+  {
+    "id": "tencent-hunyuan-free",
+    "provider": "Tencent Hunyuan",
+    "product": "混元 API",
+    "owner": "腾讯",
+    "type": "signup-credit",
+    "badge": "新用户 Token",
+    "summary": "混元 Lite 永久免费，另送 100 万共享 Token 有效期 12 个月",
+    "detail": "混元 Lite 免费但有默认并发上限；十个主要模型共享 100 万 Token，有效期 12 个月。",
+    "risk": "Lite 有并发上限",
+    "officialUrl": "https://cloud.tencent.com/product/hunyuan",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/offer_tencentcloud.png",
+    "tokens": 1000000,
+    "tokenLabel": "100 万 Token"
+  },
+  {
+    "id": "modelscope-free-api",
+    "provider": "ModelScope",
+    "product": "模型 API",
+    "owner": "阿里",
+    "type": "daily-credits",
+    "badge": "每日免费额度",
+    "summary": "每天 2000 次免费 API 调用",
+    "detail": "额度按调用次数计算：所有模型合计每天 2000 次，单模型 500 次，00:00 重置。",
+    "risk": "00:00 重置",
+    "officialUrl": "https://modelscope.cn/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "每日",
+      "API"
+    ],
+    "logo": "/logos2/offer_modelscope.png"
+  },
+  {
+    "id": "iflytek-spark-free",
+    "provider": "iFlytek Spark MaaS",
+    "product": "星火 API",
+    "owner": "科大讯飞",
+    "type": "api-trial",
+    "badge": "免费 API",
+    "summary": "Spark Lite 免费，另有 Spark-X2.6 Token 活动",
+    "detail": "Spark Lite 免费；注册活动可在 MaaS 控制台领取 Spark-X2.6 Token。",
+    "risk": "活动额度需手动领取",
+    "officialUrl": "https://www.xfyun.cn/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "API"
+    ],
+    "logo": "/logos2/offer_xinghuo.png"
+  },
+  {
+    "id": "hyperbolic-trial",
+    "provider": "Hyperbolic",
+    "product": "推理 API",
+    "owner": "Hyperbolic",
+    "type": "signup-credit",
+    "badge": "新用户额度",
+    "summary": "注册送 1 美元体验额度，没有循环免费重置",
+    "detail": "新账号获赠 1 美元体验额度，用完后按余额计费。",
+    "risk": "没有循环免费重置",
+    "officialUrl": "https://hyperbolic.xyz/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/hyperbolic_xyz.png",
+    "creditUsd": 1
+  },
+  {
+    "id": "nebius-trial",
+    "provider": "Nebius AI Studio",
+    "product": "Token Factory",
+    "owner": "Nebius",
+    "type": "signup-credit",
+    "badge": "新用户额度",
+    "summary": "新账号送 1 美元体验额度，有效期 30 天",
+    "detail": "注册时需设置账单信息，1 美元额度有效期 30 天。",
+    "risk": "需绑卡",
+    "officialUrl": "https://studio.nebius.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "需绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/nebius_com.png",
+    "creditUsd": 1
+  },
+  {
+    "id": "fal-trial",
+    "provider": "Fal.ai",
+    "product": "生成式媒体 API",
+    "owner": "Fal.ai",
+    "type": "signup-credit",
+    "badge": "新用户额度",
+    "summary": "注册送 1 美元体验额度，另有免费沙盒接口",
+    "detail": "新账号获赠体验额度与免费沙盒接口，按模型排队。",
+    "risk": "按模型排队",
+    "officialUrl": "https://fal.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/fal_ai.webp",
+    "creditUsd": 1
+  },
+  {
+    "id": "together-trial",
+    "provider": "Together AI",
+    "product": "推理 API",
+    "owner": "Together AI",
+    "type": "signup-credit",
+    "badge": "新用户额度",
+    "summary": "注册送 1 美元体验额度，另有免费试用接口",
+    "detail": "新账号获赠 1 美元体验额度与限速免费接口，用完后需绑定支付方式继续使用。",
+    "risk": "额度用完后需绑卡",
+    "officialUrl": "https://www.together.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/Together_AI.png",
+    "creditUsd": 1
+  },
+  {
+    "id": "jina-free-tokens",
+    "provider": "Jina AI",
+    "product": "Reader、Search 与 Embeddings API",
+    "owner": "Jina AI",
+    "type": "signup-credit",
+    "badge": "新用户 Token",
+    "summary": "送 1000 万免费 Token，覆盖 Reader、Search、Embeddings 与 Reranker",
+    "detail": "每个新用户自动生成 API Key 并赠送 1000 万免费 Token，无需绑卡，仅限非商业用途。",
+    "risk": "仅限非商业用途",
+    "officialUrl": "https://jina.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "免绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/jina_ai.webp",
+    "tokens": 10000000,
+    "tokenLabel": "1000 万 Token"
+  },
+  {
+    "id": "baishan-credit",
+    "provider": "Baishan AI Computing",
+    "product": "AI 推理 API",
+    "owner": "白山云",
+    "type": "signup-credit",
+    "badge": "新用户额度",
+    "summary": "实名后送 150 元，首次付费调用后再送 300 元",
+    "detail": "实名认证后赠送 150 元，首次付费调用后再赠送 300 元，代金券长期有效。",
+    "risk": "需实名认证",
+    "officialUrl": "https://www.baishan.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/baishan_com.png",
+    "creditUsd": 63
+  },
+  {
+    "id": "azure-students-credit",
+    "provider": "Azure for Students",
+    "product": "Azure 学生订阅",
+    "owner": "微软",
+    "type": "signup-credit",
+    "badge": "新用户额度",
+    "summary": "学生可获 100 美元 Azure 额度，有效期 12 个月，无需绑卡",
+    "detail": "全日制高校学生可获赠 100 美元 Azure 额度，有效期 12 个月，并附带部分免费服务；需通过学校账号或学生身份验证。",
+    "risk": "仅限学生，有效期 12 个月",
+    "officialUrl": "https://azure.microsoft.com/en-us/free/students",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/offer_azure.png",
+    "creditUsd": 100
+  },
+  {
+    "id": "aws-free-tier-credit",
+    "provider": "AWS Free Tier",
+    "product": "免费套餐",
+    "owner": "亚马逊",
+    "type": "signup-credit",
+    "badge": "新用户额度",
+    "summary": "最高 200 美元 AWS 抵扣金，另有长期免费服务",
+    "detail": "新客户注册可获 100 美元抵扣金，完成入门任务最多再得 100 美元，有效期最长 6 个月。",
+    "risk": "需要绑卡，额度有效期 6 个月",
+    "officialUrl": "https://aws.amazon.com/free/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "免实名",
+      "需绑卡",
+      "新用户",
+      "API"
+    ],
+    "logo": "/logos2/aws_amazon_com.png",
+    "creditUsd": 200
+  }
+]

@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "ace-music-free",
+    "provider": "ACE Music",
+    "product": "Free Plan",
+    "owner": "ACE Music",
+    "type": "daily-credits",
+    "badge": "Daily free generations",
+    "summary": "Generate 4 AI songs per day on the free plan",
+    "detail": "The free ACE Music plan lets you generate 4 songs per day with no card required, using a shared creation queue. Paid Creator and Artist plans raise the allowance; free generations are enough for daily demos, shorts and background tracks.",
+    "risk": "Shared creation queue on the free plan; 4 songs per day cap",
+    "officialUrl": "https://acemusic.ai/pricing/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No card",
+      "Daily"
+    ],
+    "logo": "/logos2/offer_acemusic.ico"
+  },
+  {
+    "id": "nace-drex",
+    "provider": "Nace AI",
+    "product": "Drex API",
+    "owner": "Nace AI",
+    "type": "monthly-credits",
+    "badge": "Monthly free credit",
+    "summary": "$5 signup credit plus $5 monthly free credit for Drex models",
+    "detail": "New accounts get $5 in signup credits after human verification (Google sign-in or a GitHub account at least 30 days old), and eligible accounts also receive a $5 monthly allowance on the same day. Covers all platform models including Drex Max v2.5 and Drex Max v2; no card required, grant pool is limited.",
+    "risk": "Human verification required; monthly allowance needs an account aged 30+ days; limited grant pool",
+    "officialUrl": "https://console.nace.ai/docs/drex/reference/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No card",
+      "Monthly",
+      "API",
+      "New user"
+    ],
+    "creditUsd": 5,
+    "logo": "/logos2/offer_nace.ico"
+  },
+  {
+    "id": "zed-free",
+    "provider": "Zed",
+    "product": "Free Plan",
+    "owner": "Zed Industries",
+    "type": "monthly-credits",
+    "badge": "Monthly free credit",
+    "summary": "Free AI code editor with $5 of monthly token credit",
+    "detail": "The Zed editor is free to use and its free plan includes $5 of monthly token credit for Zed-hosted models, with usage beyond that billed at list price. New users also get a 14-day Pro trial with $5 of GPT-6 Luna usage and unlimited accepted edit predictions, no card required. Bring-your-own API keys and local models are supported.",
+    "risk": "Credit is small for heavy agent use; overage is billed at list price on paid plans",
+    "officialUrl": "https://zed.dev/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No card",
+      "Monthly",
+      "API"
+    ],
+    "creditUsd": 5,
+    "logo": "/logos2/offer_zed.png"
+  },
+  {
+    "id": "requesty-free",
+    "provider": "Requesty",
+    "product": "Free AI Gateway",
+    "owner": "Requesty",
+    "type": "daily-credits",
+    "badge": "Daily free requests",
+    "summary": "200 free LLM requests per day on $0 models, no card required",
+    "detail": "Free plan gives 200 requests per day across all free models (20 requests per minute) with no card, no expiry and no token charges. Works through one OpenAI-compatible endpoint in Claude Code, Cline, Cursor and other coding agents; free models include Gemma 4 31B and NVIDIA Nemotron 3 Ultra and 3.5 Lightning. Routing, caching and EU data residency are included.",
+    "risk": "Daily request cap shared across all free models; free model lineup may change",
+    "officialUrl": "https://www.requesty.ai/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No card",
+      "Daily",
+      "API"
+    ],
+    "logo": "/logos2/offer_requesty.ico"
+  },
+  {
+    "id": "freepi-free",
+    "provider": "Freepi",
+    "product": "Free AI CLI",
+    "owner": "Freepi",
+    "type": "daily-credits",
+    "badge": "Daily free credits",
+    "summary": "Unlimited free Particle-1 in the terminal CLI plus a daily allowance for other free models",
+    "detail": "No card or API key. Signed-in CLI and Desktop users get unlimited free Particle-1 for a limited time; DeepSeek V4.1 Flash, GLM 5.3 Flash and other free models draw on a daily free allowance that refills at UTC midnight. Terminal ads and free-tier trace sharing pay for the service; up to 4 parallel sessions.",
+    "risk": "Terminal ads; free-tier traces may be used for training; unlimited Particle-1 is limited time",
+    "officialUrl": "https://freepi.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily",
+      "Unlimited"
+    ],
+    "logo": "/logos2/offer_freepi.ico"
+  },
+  {
+    "id": "rime-free",
+    "provider": "Rime AI",
+    "product": "Voice API Free Plan",
+    "owner": "Rime Labs",
+    "type": "monthly-credits",
+    "badge": "Monthly free credits",
+    "summary": "$50 free usage every month across all Rime voice models",
+    "detail": "Every account gets $50 of free usage each month for Prism speech-to-speech, Mist v3 and Coda v2 text-to-speech and Rime STT; no card required, no rollover. Intended for evaluation and development; sensitive caller audio is not allowed.",
+    "risk": "No rollover; evaluation and development use only",
+    "officialUrl": "https://www.rime.ai/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Monthly",
+      "API"
+    ],
+    "logo": null,
+    "creditUsd": 50
+  },
+  {
+    "id": "qiniu-conatus-free",
+    "provider": "Qiniu Cloud",
+    "product": "Conatus Free",
+    "owner": "Qiniu Cloud",
+    "type": "daily-token",
+    "badge": "Daily 100M tokens",
+    "summary": "100M free tokens per day for real-name verified accounts; campaign ends December 31",
+    "detail": "Real-name verified accounts can call the Conatus free model with 100M free tokens per day until December 31, 2026 at 23:59 Beijing time. Quota resets at midnight and does not roll over; accounts that top up over CNY 100 get 1B tokens per day.",
+    "risk": "Real-name verification required; campaign ends 2026-12-31",
+    "officialUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2026-12-31",
+    "tags": [
+      "No card",
+      "Daily",
+      "API",
+      "Limited time"
+    ],
+    "logo": null,
+    "tokens": 100000000,
+    "tokenLabel": "100M tokens/day"
+  },
+  {
+    "id": "railway-free",
+    "provider": "Railway",
+    "product": "Free plan",
+    "owner": "Railway",
+    "type": "monthly-credits",
+    "badge": "Monthly free usage",
+    "summary": "$5 of resource usage every month, no credit card required",
+    "detail": "Every workspace can run on the Free plan at $0 a month with $5 of resource usage each billing cycle that does not roll over; services sleep when idle and wake on the next request. New accounts also get a 30-day trial with higher limits and a one-time $5 grant.",
+    "risk": "Usage resets each billing cycle; services sleep when idle",
+    "officialUrl": "https://docs.railway.com/pricing/free-plan",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Monthly"
+    ],
+    "logo": "/logos2/railway_com.png",
+    "creditUsd": 5
+  },
+  {
+    "id": "codex-students",
+    "provider": "OpenAI",
+    "product": "Codex for Students",
+    "owner": "OpenAI",
+    "type": "signup-credit",
+    "badge": "Student credit",
+    "summary": "$100 in ChatGPT credits for verified university students in the US and Canada",
+    "detail": "Verified university students in the United States and Canada can claim $100 in ChatGPT credits to use in Codex; one offer per student, subject to successful verification.",
+    "risk": "US and Canada students only; student verification required",
+    "officialUrl": "https://developers.openai.com/community/students",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "New user"
+    ],
+    "logo": "/logos2/OpenAI_Codex.png",
+    "creditUsd": 100
+  },
+  {
+    "id": "claude-duet-credit",
+    "provider": "Claude Duet",
+    "product": "Promotional credit",
+    "owner": "Anthropic",
+    "type": "monthly-credits",
+    "badge": "Weekly promo credit",
+    "summary": "$500 in Claude Duet credit each week, up to $3,500 total through January 8",
+    "detail": "Select eligible Claude Duet users on Pro, Max, Ultra or Team plans receive $500 USD of promotional credit each week up to $3,500 in total; unused credit expires at each weekly reset and the last week's credit lasts until January 8, 2027 at 11:59 PM PT. Team trials are not eligible.",
+    "risk": "Paid Pro, Max, Ultra or Team plan required; select eligible accounts in supported countries; ends January 8, 2027",
+    "officialUrl": "https://support.claude.com/en/articles/18518702-claude-duet-promotional-credit",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-01-08",
+    "gated": true,
+    "tags": [
+      "Card required",
+      "Limited time"
+    ],
+    "logo": "/logos2/offer_claude.png",
+    "creditUsd": 3500
+  },
+  {
+    "id": "aws-activate",
+    "provider": "AWS Activate",
+    "product": "Startup credits",
+    "owner": "Amazon",
+    "type": "signup-credit",
+    "badge": "Startup credits",
+    "summary": "Up to $5,000 for self-funded startups and up to $200,000 for funded startups",
+    "detail": "Activate Founders is open to bootstrapped or self-funded startups and starts with $1,000 in Activate Credits, with select participants qualifying for up to $5,000. Activate Portfolio offers up to $200,000 for pre-Series B startups that apply with an Organization ID from an Activate Provider such as an accelerator, angel investor or VC firm.",
+    "risk": "Startup eligibility review; Portfolio tier needs an Activate Provider Org ID",
+    "officialUrl": "https://aws.amazon.com/startups/credits/",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/aws_amazon_com.png",
+    "creditUsd": 200000
+  },
+  {
+    "id": "google-for-startups",
+    "provider": "Google for Startups",
+    "product": "Cloud Program",
+    "owner": "Google",
+    "type": "signup-credit",
+    "badge": "Startup credits",
+    "summary": "Up to $2,000 for early-stage startups and up to $350,000 for AI-first funded startups",
+    "detail": "The Start tier gives digital-native startups with a working MVP up to $2,000 in Google Cloud credits valid for one year. The Scale tier is for VC-funded startups with verifiable pre-seed to Series A funding and offers up to $200,000, or up to $350,000 for AI-first startups.",
+    "risk": "Startup eligibility review; Scale tier needs verifiable funding",
+    "officialUrl": "https://cloud.google.com/startup",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/offer_googlecloud.png",
+    "creditUsd": 350000
+  },
+  {
+    "id": "microsoft-startups",
+    "provider": "Microsoft for Startups",
+    "product": "Startup credits",
+    "owner": "Microsoft",
+    "type": "signup-credit",
+    "badge": "Startup credits",
+    "summary": "Up to $150,000 in Azure startup credits for eligible startups",
+    "detail": "Microsoft for Startups gives eligible startups access to up to $150,000 USD in Azure startup credits to build, test and scale, along with Foundry model testing, GitHub to Azure CI/CD tooling and go-to-market support through the Microsoft Commercial Marketplace.",
+    "risk": "Startup eligibility review; credits unlock as you grow on Azure",
+    "officialUrl": "https://www.microsoft.com/en-us/startups",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/offer_azure.png",
+    "creditUsd": 150000
+  },
+  {
+    "id": "cloudflare-startups",
+    "provider": "Cloudflare for Startups",
+    "product": "Startup Program",
+    "owner": "Cloudflare",
+    "type": "signup-credit",
+    "badge": "Startup credits",
+    "summary": "Up to $350,000 in credits across $10k, $100k and $350k tiers",
+    "detail": "Cloudflare for Startups gives early-stage companies credits for a year: $10k for bootstrapped or self-funded startups under $1M raised, $100k for funded startups under $5M raised, and $350k for startups with $5M+ raised backed by an affiliated partner.",
+    "risk": "Startup eligibility review; higher tiers need funding and partner affiliation",
+    "officialUrl": "https://www.cloudflare.com/startups/",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/offer_cloudflare.png",
+    "creditUsd": 350000
+  },
+  {
+    "id": "together-build",
+    "provider": "Together AI",
+    "product": "Startup Accelerator",
+    "owner": "Together AI",
+    "type": "signup-credit",
+    "badge": "Startup credits",
+    "summary": "Up to $15K for Build, $30K for Scale and $50K for Grow startups",
+    "detail": "The selection-based Startup Accelerator gives up to $15K in platform credits for startups that raised up to $5M, up to $30K for those that raised $5M to $10M, and up to $50K for those over $10M, plus forward-deployed engineering hours; credits do not apply to Reserved GPU Clusters.",
+    "risk": "Selection-based program; credits exclude Reserved GPU Clusters",
+    "officialUrl": "https://www.together.ai/startup-accelerator",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/Together_AI.png",
+    "creditUsd": 50000
+  },
+  {
+    "id": "alibaba-ai-catalyst",
+    "provider": "Alibaba Cloud AI Catalyst",
+    "product": "AI Catalyst Program",
+    "owner": "Alibaba Cloud",
+    "type": "signup-credit",
+    "badge": "Startup tokens and credits",
+    "summary": "Up to 2B free Model Studio tokens plus up to $120k in cloud credits",
+    "detail": "The Alibaba Cloud AI Catalyst Program offers startups up to 2 billion free Model Studio tokens, up to $120k in cloud credits support, POC coupons and 1:1 technical office hours.",
+    "risk": "Startup application and review required",
+    "officialUrl": "https://www.alibabacloud.com/en/startup/ai",
+    "verifiedAt": "2026-12-30",
+    "gated": true,
+    "tags": [
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/alibabacloud_com.png",
+    "tokens": 2000000000,
+    "tokenLabel": "2B tokens",
+    "creditUsd": 120000
+  },
+  {
+    "id": "llm7-free",
+    "provider": "LLM7.io",
+    "product": "Free LLM API",
+    "owner": "LLM7.io",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "Free OpenAI-compatible API with 10 requests per minute, 40 with a token",
+    "detail": "LLM7.io offers a free OpenAI-compatible endpoint for open models with about 10 requests per minute without a key and 40 requests per minute with a free token; limits and available models follow the official site.",
+    "risk": "Fair-use limits; model availability varies",
+    "officialUrl": "https://llm7.io/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/llm7_io.webp"
+  },
+  {
+    "id": "agentrouter-credits",
+    "provider": "AgentRouter",
+    "product": "Coding API Credits",
+    "owner": "AgentRouter",
+    "type": "daily-credits",
+    "badge": "Daily free credits",
+    "summary": "$25 free credit per daily check-in plus $50 invite credit",
+    "detail": "Third-party relay station: log out and back in once a day to receive $25 in credit; invitees get $50. Popular model batches may run out each day.",
+    "risk": "Third-party relay; daily model quota may run out",
+    "officialUrl": "https://agentrouter.org/",
+    "verifiedAt": "2026-12-30",
+    "creditUsd": 25,
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily",
+      "API",
+      "Invite"
+    ],
+    "logo": null
+  },
+  {
+    "id": "voyage-free-tokens",
+    "provider": "Voyage AI",
+    "product": "Embeddings & Rerank API",
+    "owner": "MongoDB",
+    "type": "signup-credit",
+    "badge": "Free token allowance",
+    "summary": "First 200M tokens free on current embedding and reranker models",
+    "detail": "Every account gets the first 200 million tokens free for voyage-4-large, voyage-4, voyage-4-lite, voyage-context-4, voyage-code-4 and rerank models; finance and law models include 50M free tokens.",
+    "risk": "Embeddings and rerank usage only; Batch API not covered",
+    "officialUrl": "https://docs.voyageai.com/docs/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/voyageai_com.svg",
+    "tokens": 200000000,
+    "tokenLabel": "200M tokens"
+  },
+  {
+    "id": "scaledown-free",
+    "provider": "ScaleDown",
+    "product": "Constrained Decoding API",
+    "owner": "ScaleDown",
+    "type": "api-trial",
+    "badge": "Limited-time free API",
+    "summary": "Unlimited free API usage for December plus 50M starter tokens",
+    "detail": "All five constrained decoding models (Classify, Extract, Toolcall, Summarize, Compress) are $0 with no rate limits through 2026-12-31; new accounts also get 50M free tokens with no card required.",
+    "risk": "Promotion ends 2026-12-31; task-specific models only",
+    "officialUrl": "https://www.scaledown.ai/pricing/",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2026-12-31",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API",
+      "Limited time",
+      "Unlimited"
+    ],
+    "logo": "/logos2/scaledown_ai.webp",
+    "tokens": 50000000,
+    "tokenLabel": "50M tokens"
+  },
+  {
+    "id": "google-ai-studio-free",
+    "provider": "Google AI Studio",
+    "product": "Gemini Developer API",
+    "owner": "Google",
+    "type": "daily-token",
+    "badge": "Daily free tier",
+    "summary": "Free tier gives daily tokens per project and model",
+    "detail": "The free tier has RPM, TPM and RPD limits and resets at midnight Pacific time; experimental models may not have a free tier.",
+    "risk": "Resets at midnight Pacific time",
+    "officialUrl": "https://aistudio.google.com/",
+    "verifiedAt": "2026-12-30",
+    "hot": 5,
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily",
+      "API"
+    ],
+    "logo": "/logos2/offer_aistudio.png"
+  },
+  {
+    "id": "groq-free-plan",
+    "provider": "Groq Cloud",
+    "product": "Free Plan",
+    "owner": "Groq",
+    "type": "daily-token",
+    "badge": "Daily free tier",
+    "summary": "Free plan includes daily request and token limits per model",
+    "detail": "Free plan example: gpt-oss-20b allows 1,000 requests/day and 200K tokens/day (30 RPM, 8K TPM); other models have their own limits in the console.",
+    "risk": "Example limits follow the console",
+    "officialUrl": "https://console.groq.com/",
+    "verifiedAt": "2026-12-30",
+    "hot": 9,
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily",
+      "API"
+    ],
+    "logo": "/logos2/offer_groq.png"
+  },
+  {
+    "id": "cloudflare-daily",
+    "provider": "Cloudflare",
+    "product": "Workers AI",
+    "owner": "Cloudflare",
+    "type": "daily-credits",
+    "badge": "Daily free tier",
+    "summary": "Free plan includes 10,000 Neurons per day",
+    "detail": "Resets daily at 00:00 UTC; once used up the free plan stops serving requests, and newer flagship models may require paid or prepaid Credits.",
+    "risk": "Resets daily at 00:00 UTC",
+    "officialUrl": "https://developers.cloudflare.com/workers-ai/",
+    "verifiedAt": "2026-12-30",
+    "hot": 11,
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily",
+      "API"
+    ],
+    "logo": "/logos2/offer_cloudflare.png"
+  },
+  {
+    "id": "openrouter-free-models",
+    "provider": "OpenRouter",
+    "product": "Free Models",
+    "owner": "OpenRouter",
+    "type": "daily-credits",
+    "badge": "Daily free requests",
+    "summary": "50 free-model requests per day, 1,000 per day after a 10-credit top-up",
+    "detail": "Only models marked :free qualify; under 10 credits of lifetime top-up gives 50 requests/day, reaching it gives 1,000 requests/day, counted per UTC day.",
+    "risk": "Only models marked :free qualify",
+    "officialUrl": "https://openrouter.ai/",
+    "verifiedAt": "2026-12-30",
+    "hot": 10,
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily",
+      "API"
+    ],
+    "logo": "/logos2/offer_openrouter.png"
+  },
+  {
+    "id": "sambanova-free",
+    "provider": "SambaNova Cloud",
+    "product": "Free Tier",
+    "owner": "SambaNova",
+    "type": "daily-credits",
+    "badge": "Daily free tier",
+    "summary": "Free tier with daily limits, no credit card required",
+    "detail": "Some Preview models show 20 RPM, 20 requests/day and 200K tokens/day; available models can change at any time.",
+    "risk": "Some Preview models have daily limits",
+    "officialUrl": "https://cloud.sambanova.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily",
+      "API"
+    ],
+    "logo": "/logos2/offer_sambanova.png"
+  },
+  {
+    "id": "github-copilot-free",
+    "provider": "GitHub",
+    "product": "Copilot Free",
+    "owner": "Microsoft",
+    "type": "monthly-credits",
+    "badge": "Monthly free tier",
+    "summary": "2,000 code completions and AI Credits per month",
+    "detail": "Resets on the 1st of each month at 00:00 UTC; limited to the individual free plan and auto-selected starter models, while Chat and Agent consume AI Credits.",
+    "risk": "Individual free plan only",
+    "officialUrl": "https://github.com/features/copilot",
+    "verifiedAt": "2026-12-30",
+    "hot": 12,
+    "tags": [
+      "No KYC",
+      "No card",
+      "Monthly"
+    ],
+    "logo": "/logos2/offer_githubcopilot.png"
+  },
+  {
+    "id": "cohere-trial",
+    "provider": "Cohere",
+    "product": "Trial API Key",
+    "owner": "Cohere",
+    "type": "monthly-credits",
+    "badge": "New user trial",
+    "summary": "Trial key on signup with 1,000 API calls per month",
+    "detail": "For evaluation only, not for production or commercial use; most Chat models are limited to 20 calls/minute and the model list may change.",
+    "risk": "Evaluation only, not for commercial use",
+    "officialUrl": "https://dashboard.cohere.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "Monthly",
+      "API"
+    ],
+    "logo": "/logos2/offer_cohere.png"
+  },
+  {
+    "id": "nvidia-nim-trial",
+    "provider": "NVIDIA",
+    "product": "NIM Build",
+    "owner": "NVIDIA",
+    "type": "api-trial",
+    "badge": "Free API trial",
+    "summary": "Try NIM model APIs for free after signing in",
+    "detail": "No credit card required and aimed at developer exploration; NVIDIA does not publish a fixed daily limit, so check the Build page and console.",
+    "risk": "No credit card required",
+    "officialUrl": "https://build.nvidia.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/offer_nvidia.png"
+  },
+  {
+    "id": "cerebras-credit",
+    "provider": "Cerebras Cloud",
+    "product": "New Account Credits",
+    "owner": "Cerebras",
+    "type": "signup-credit",
+    "badge": "New user credit",
+    "summary": "$5 of inference credit after verifying a payment method",
+    "detail": "Valid for 30 days with no permanent free tier; payment verification and promotion terms may change.",
+    "risk": "Payment verification required, valid for 30 days",
+    "officialUrl": "https://cloud.cerebras.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "Card required",
+      "New user"
+    ],
+    "logo": "/logos2/offer_cerebras.png",
+    "creditUsd": 5
+  },
+  {
+    "id": "google-cloud-trial",
+    "provider": "Google Cloud",
+    "product": "Free Trial",
+    "owner": "Google",
+    "type": "signup-credit",
+    "badge": "New customer credit",
+    "summary": "$300 of trial credit valid for 90 days for new customers",
+    "detail": "New customers in eligible regions only; you are not charged automatically before upgrading, and some products add always-free monthly allowances.",
+    "risk": "Payment method required, new customers only",
+    "officialUrl": "https://cloud.google.com/free",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "Card required",
+      "New user"
+    ],
+    "logo": "/logos2/offer_googlecloud.png",
+    "creditUsd": 300
+  },
+  {
+    "id": "azure-free-account",
+    "provider": "Microsoft Azure",
+    "product": "Free Account",
+    "owner": "Microsoft",
+    "type": "signup-credit",
+    "badge": "New customer credit",
+    "summary": "$200 of trial credit valid for 30 days for new customers",
+    "detail": "One per new customer and benefits vary by region; also includes 12 months of popular services and always-free service allowances.",
+    "risk": "Payment method required, new customers only",
+    "officialUrl": "https://azure.microsoft.com/en-us/pricing/free-services/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "Card required",
+      "New user"
+    ],
+    "logo": "/logos2/offer_azure.png",
+    "creditUsd": 200
+  },
+  {
+    "id": "mistral-vibe-free",
+    "provider": "Mistral",
+    "product": "Le Chat / Vibe Free",
+    "owner": "Mistral AI",
+    "type": "free-chat",
+    "badge": "Free chat",
+    "summary": "Consumer Free mode includes limited messages and basic image generation",
+    "detail": "Messages, search, coding sessions and image generation are dynamically rate-limited; no free API, API calls must be purchased separately.",
+    "risk": "No free API included",
+    "officialUrl": "https://chat.mistral.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Free chat"
+    ],
+    "logo": "/logos2/offer_lechat.png"
+  },
+  {
+    "id": "chatgpt-free",
+    "provider": "ChatGPT",
+    "product": "Free",
+    "owner": "OpenAI",
+    "type": "free-chat",
+    "badge": "Free chat",
+    "summary": "Free plan includes text chat and limited multimodal features",
+    "detail": "Uploads, images, voice and advanced models have dynamic limits; capabilities and allowances change with the official plan page.",
+    "risk": "Advanced models and multimodal features have dynamic limits",
+    "officialUrl": "https://chatgpt.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Free chat"
+    ],
+    "logo": "/logos2/offer_chatgpt.png"
+  },
+  {
+    "id": "claude-free",
+    "provider": "Claude",
+    "product": "Free",
+    "owner": "Anthropic",
+    "type": "free-chat",
+    "badge": "Free chat",
+    "summary": "Limited basic conversations every day",
+    "detail": "Limits reset dynamically roughly every 5 hours and weekly; there is no fixed message count and usage depends on model, conversation length and complexity.",
+    "risk": "Resets dynamically about every 5 hours and weekly",
+    "officialUrl": "https://claude.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Free chat"
+    ],
+    "logo": "/logos2/offer_claude.png"
+  },
+  {
+    "id": "gemini-app-free",
+    "provider": "Google Gemini",
+    "product": "Free",
+    "owner": "Google",
+    "type": "free-chat",
+    "badge": "Free chat",
+    "summary": "Free tier includes Q&A, images and limited Deep Research",
+    "detail": "Usage limits vary by region, language and device, and are counted separately from the Gemini API free tier.",
+    "risk": "Counted separately from the Gemini API free tier",
+    "officialUrl": "https://gemini.google.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Free chat"
+    ],
+    "logo": "/logos2/offer_gemini.png"
+  },
+  {
+    "id": "zai-free-chat",
+    "provider": "Z.ai",
+    "product": "GLM Chat",
+    "owner": "Zhipu AI",
+    "type": "free-chat",
+    "badge": "Free chat",
+    "summary": "GLM web chat is free to use",
+    "detail": "GLM web chat is free to use; feature switches, file uploads and advanced capability limits after login follow the official page.",
+    "risk": "Advanced capability limits follow the official page",
+    "officialUrl": "https://chat.z.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Free chat"
+    ],
+    "logo": "/logos2/offer_zhipuplatform.png"
+  },
+  {
+    "id": "manus-free",
+    "provider": "Manus",
+    "product": "Free Plan",
+    "owner": "Manus",
+    "type": "daily-credits",
+    "badge": "Daily free tier",
+    "summary": "300 credits refreshed daily",
+    "detail": "The official help center states the Free plan gives 300 credits per day for quick answers with 1 concurrent task; daily credits are limited to Manus 2.0 lite and have a monthly usage cap.",
+    "risk": "Daily credits are limited to Manus 2.0 lite",
+    "officialUrl": "https://manus.im/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily"
+    ],
+    "logo": "/logos2/offer_manus_free.png"
+  },
+  {
+    "id": "vercel-gateway-free",
+    "provider": "Vercel AI Gateway",
+    "product": "Free Users",
+    "owner": "Vercel",
+    "type": "monthly-credits",
+    "badge": "Monthly free tier",
+    "summary": "$5 of model credit every 30 days",
+    "detail": "The official FAQ states unpaid users get $5 of Gateway credit every 30 days for hundreds of text, image and video models; it stops once you first pay.",
+    "risk": "Stops after your first payment",
+    "officialUrl": "https://vercel.com/ai-gateway",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Monthly",
+      "API"
+    ],
+    "logo": "/logos2/offer_vercel_gateway_free.png",
+    "creditUsd": 5
+  },
+  {
+    "id": "qoder-free",
+    "provider": "Qoder",
+    "product": "Free Plan",
+    "owner": "Alibaba",
+    "type": "monthly-credits",
+    "badge": "Monthly free tier",
+    "summary": "300 Credits on trial",
+    "detail": "The official pricing page shows the Free plan includes a 2-week Pro trial and 300 Credits, plus basic message limits and BYOK; credits are consumed by agent, chat and knowledge engine tasks.",
+    "risk": "Includes a 2-week Pro trial",
+    "officialUrl": "https://qoder.com/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Monthly",
+      "New user"
+    ],
+    "logo": "/logos2/offer_qoder_free.png"
+  },
+  {
+    "id": "elevenlabs-free",
+    "provider": "ElevenLabs",
+    "product": "Free Plan",
+    "owner": "ElevenLabs",
+    "type": "monthly-credits",
+    "badge": "Monthly free tier",
+    "summary": "10,000 Credits every month",
+    "detail": "The official pricing page states the Free plan includes 10,000 Credits per month covering speech, transcription, sound effects and design; some features and commercial use require an upgrade.",
+    "risk": "Some features require an upgrade",
+    "officialUrl": "https://elevenlabs.io/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Monthly"
+    ],
+    "logo": "/logos2/offer_elevenlabs_free.png"
+  },
+  {
+    "id": "novita-signup",
+    "provider": "Novita AI",
+    "product": "Referral Program",
+    "owner": "Novita AI",
+    "type": "signup-credit",
+    "badge": "New user trial credit",
+    "summary": "$10 credit for both sides through referral",
+    "detail": "The official campaign page says invited users who sign up and verify GitHub get $10 of LLM API credit each, up to $500 per person; coupons expire in 90 days and rate limits apply.",
+    "risk": "Requires an invite and GitHub verification",
+    "officialUrl": "https://novita.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "Invite"
+    ],
+    "logo": "/logos2/offer_novita_signup.png",
+    "creditUsd": 10
+  },
+  {
+    "id": "stability-signup",
+    "provider": "Stability AI",
+    "product": "Platform API",
+    "owner": "Stability AI",
+    "type": "signup-credit",
+    "badge": "New user trial credit",
+    "summary": "25 free Credits for new accounts",
+    "detail": "The official quickstart and platform docs show new accounts get 25 free Credits, with 1 Credit worth about $0.01, for Stable Image and Stable Audio models.",
+    "risk": "1 Credit is worth about $0.01",
+    "officialUrl": "https://platform.stability.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "New user"
+    ],
+    "logo": "/logos2/offer_stability_signup.png"
+  },
+  {
+    "id": "replicate-free",
+    "provider": "Replicate",
+    "product": "Try for Free",
+    "owner": "Replicate",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "Selected models can be tried for free",
+    "detail": "The official billing docs state you can run models in the try-for-free collection; after that you need billing and Credits. Exact limits are not published, so check the model page before commercial use.",
+    "risk": "Credits required after the free allowance",
+    "officialUrl": "https://replicate.com/collections/try-for-free",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "API"
+    ],
+    "logo": "/logos2/offer_replicate_free.png"
+  },
+  {
+    "id": "pollinations-free",
+    "provider": "Pollinations AI",
+    "product": "Classic Free API",
+    "owner": "Pollinations AI",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "Free image and text APIs without a key",
+    "detail": "The official API docs keep the Classic Free API: images are limited to one request per IP every 45 seconds at up to 768x768; text is one request per IP every 45 seconds and up to 100 per day.",
+    "risk": "Anonymous rate limit: one request per IP every 45 seconds",
+    "officialUrl": "https://pollinations.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/offer_pollinations_free.png"
+  },
+  {
+    "id": "openai-sharing-tokens",
+    "provider": "OpenAI",
+    "product": "Data Sharing Tokens",
+    "owner": "OpenAI",
+    "type": "daily-token",
+    "badge": "Daily tokens",
+    "summary": "Daily free tokens for sharing traffic",
+    "detail": "The data-sharing program grants complimentary daily tokens by tier: 1M for large models and 10M for small models on Launch and Grow, 250K and 2.5M on Build; you must voluntarily share inputs and outputs.",
+    "risk": "Requires voluntarily sharing inputs and outputs",
+    "officialUrl": "https://platform.openai.com/settings/organization/data-controls/sharing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily"
+    ],
+    "logo": "/logos2/offer_openai_sharing_tokens.png"
+  },
+  {
+    "id": "minimax-agent-free",
+    "provider": "MiniMax Agent",
+    "product": "Free Trial",
+    "owner": "MiniMax",
+    "type": "daily-credits",
+    "badge": "Daily free tier",
+    "summary": "1,000 credits for new users",
+    "detail": "Official launch posts and financial media reported that MiniMax Agent offered new users 1,000 credits for multi-step research and multimodal tasks; consumption rules and current promotions follow the official site.",
+    "risk": "Promotion follows the official site",
+    "officialUrl": "https://agent.minimax.io/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "New user"
+    ],
+    "logo": "/logos2/offer_minimax_agent_free.png"
+  },
+  {
+    "id": "lmarena-free-chat",
+    "provider": "LMArena",
+    "product": "Beta",
+    "owner": "LMArena",
+    "type": "free-chat",
+    "badge": "Free chat",
+    "summary": "Free side-by-side chat with multiple models",
+    "detail": "The official README says you can chat with leading AI models for free at lmarena.ai and view the leaderboard; Battle and Direct modes are good for testing frontier models.",
+    "risk": "Battle and Direct modes",
+    "officialUrl": "https://lmarena.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Free chat"
+    ],
+    "logo": "/logos2/offer_lmarena_free_chat.png"
+  },
+  {
+    "id": "meta-free-chat",
+    "provider": "Meta AI",
+    "product": "Assistant",
+    "owner": "Meta",
+    "type": "free-chat",
+    "badge": "Free chat",
+    "summary": "Free chat and image generation from Meta's assistant",
+    "detail": "Meta's official announcements and help center show Meta AI can answer questions and generate images for free on the web and in apps across Facebook, Instagram and WhatsApp.",
+    "risk": "Works across Facebook, Instagram and WhatsApp",
+    "officialUrl": "https://www.meta.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Free chat"
+    ],
+    "logo": "/logos2/offer_meta_free_chat.png"
+  },
+  {
+    "id": "google-flow-daily",
+    "provider": "Google Flow",
+    "product": "Flow Credits",
+    "owner": "Google",
+    "type": "daily-credits",
+    "badge": "Daily free tier",
+    "summary": "50 Flow credits per day for video and image generation",
+    "detail": "The official help center states everyone gets 50 Flow credits per day whether subscribed or not; non-subscribers may not be able to generate video at peak times but can still use images and Flow Agent.",
+    "risk": "Non-subscribers may not generate video at peak times",
+    "officialUrl": "https://flow.google.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily"
+    ],
+    "logo": "/logos2/labs_google.png"
+  },
+  {
+    "id": "suno-free-daily",
+    "provider": "Suno",
+    "product": "Free Plan",
+    "owner": "Suno",
+    "type": "daily-credits",
+    "badge": "Daily free tier",
+    "summary": "50 credits per day on the free plan, about 10 songs",
+    "detail": "The official pricing page states the Free plan refills 50 song credits daily, limited to free models and standard features, without commercial rights or downloads.",
+    "risk": "No commercial rights or downloads",
+    "officialUrl": "https://suno.com/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily"
+    ],
+    "logo": "/logos2/suno_com.webp"
+  },
+  {
+    "id": "lovable-free-daily",
+    "provider": "Lovable",
+    "product": "Free Plan",
+    "owner": "Lovable",
+    "type": "daily-credits",
+    "badge": "Daily free tier",
+    "summary": "5 build credits per day, capped at 30 per month",
+    "detail": "The official pricing and docs state the Free plan grants 5 build credits per day up to 30 per month, plus 20 Cloud credits per month and a daily chat allowance.",
+    "risk": "Capped at 30 credits per month",
+    "officialUrl": "https://lovable.dev/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily"
+    ],
+    "logo": "/logos2/lovable_dev.webp"
+  },
+  {
+    "id": "meta-muse-free",
+    "provider": "Meta Muse",
+    "product": "Invite Code Bundle",
+    "owner": "Meta",
+    "type": "signup-credit",
+    "badge": "New user tokens",
+    "summary": "1 billion tokens for both sides with an invite code, never expires",
+    "detail": "The free plan has weekly limits; new users can enter a valid invite code under Settings → Redeem invite code within 48 hours of joining, and both inviter and invitee get 1 billion Muse tokens that never expire, once per person.",
+    "risk": "Redeem the invite code within 48 hours of joining",
+    "officialUrl": "https://muse.ai/",
+    "verifiedAt": "2026-12-30",
+    "hot": 1,
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "Invite"
+    ],
+    "logo": "/logos2/meta_ai.png",
+    "tokens": 1000000000,
+    "tokenLabel": "1B tokens"
+  },
+  {
+    "id": "capy-free",
+    "provider": "Capy",
+    "product": "Free Plan",
+    "owner": "Scrapybara",
+    "type": "api-trial",
+    "badge": "Free unlimited",
+    "summary": "4 models unlimited on the free plan",
+    "detail": "The free plan is $0 with no card and unlimited use of 4 models: DeepSeek V4.1 Flash 1214 (default, supports image input and reasoning levels), DeepSeek V4.1 Flash 1017, GLM-5.3-Flash and Particle-1; it also includes 100 Review credits per month. Particle-1 is available worldwide, while the other three are limited to web and desktop in the US, Canada, UK and Australia, with ad cards.",
+    "risk": "Three DeepSeek and GLM models are limited to 4 countries; Particle-1 is global",
+    "officialUrl": "https://capy.ai/free",
+    "verifiedAt": "2026-12-30",
+    "hot": 2,
+    "tags": [
+      "No card",
+      "Unlimited"
+    ],
+    "logo": "/logos2/offer_capy.svg",
+    "tokenLabel": "Unlimited"
+  },
+  {
+    "id": "freecode-free",
+    "provider": "FreeCode",
+    "product": "freecode.sh",
+    "owner": "FreeCode",
+    "type": "daily-credits",
+    "badge": "Daily free tier",
+    "summary": "Free AI coding agent with DeepSeek 4.1 and Gemini 3.8 Flash built in",
+    "detail": "Free AI coding agent with no API key, subscription or card; defaults to DeepSeek 4.1 10-17, with Gemini 3.8 Flash and other models available. After login it uses a daily allowance on a 24-hour window from the first request; guests can try 3 prompts and cloud projects run 8 hours per day. The interface shows sponsor cards and data authorization can be turned off in settings.",
+    "risk": "Daily allowance resets 24 hours after the first request",
+    "officialUrl": "https://freecode.sh/",
+    "verifiedAt": "2026-12-30",
+    "hot": 3,
+    "tags": [
+      "No card",
+      "Daily"
+    ],
+    "logo": "/logos2/offer_freecode.svg"
+  },
+  {
+    "id": "freebuff-free",
+    "provider": "Freebuff",
+    "product": "Free Coding Agent",
+    "owner": "Codebuff",
+    "type": "api-trial",
+    "badge": "Free unlimited",
+    "summary": "Ad-supported free coding agent with unlimited DeepSeek V4.1 Flash",
+    "detail": "Ad-supported free coding agent with no API key, card or monthly fee; includes DeepSeek V4.1 Flash (1M context), Solar Pro 4, Solar Mini 4.5 and more across desktop, web, CLI and mobile; heavy use that hits the daily limit downgrades to lighter models.",
+    "risk": "Ad-supported; heavy use downgrades to lighter models",
+    "officialUrl": "https://freebuff.com/",
+    "verifiedAt": "2026-12-30",
+    "hot": 4,
+    "tags": [
+      "No card",
+      "Unlimited"
+    ],
+    "logo": "/logos2/offer_freebuff.png",
+    "tokenLabel": "Unlimited"
+  },
+  {
+    "id": "tokenharbor-free",
+    "provider": "Token Harbor",
+    "product": "Free",
+    "owner": "Token Harbor",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "Free allowance resets on a rolling 7-day cycle",
+    "detail": "The official pricing page states the Free plan provides a free allowance that resets on a rolling 7-day cycle, with access to promotional models such as DeepSeek V4.1 Flash and MiMo V2.6 Flash, no card required.",
+    "risk": "Resets on a rolling 7-day cycle",
+    "officialUrl": "https://tokenharbor.ai/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/token_harbor.svg"
+  },
+  {
+    "id": "hf-zerogpu-daily",
+    "provider": "Hugging Face",
+    "product": "ZeroGPU",
+    "owner": "Hugging Face",
+    "type": "daily-credits",
+    "badge": "Daily free tier",
+    "summary": "Free accounts get a daily ZeroGPU allowance",
+    "detail": "The official docs state ZeroGPU Spaces are open to all users for free, with a daily GPU quota for free accounts; PRO users get 8x the quota and higher queue priority.",
+    "risk": "Daily quota for free accounts",
+    "officialUrl": "https://huggingface.co/docs/hub/spaces-zerogpu",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily"
+    ],
+    "logo": "/logos2/huggingface_co.webp"
+  },
+  {
+    "id": "modal-starter-credit",
+    "provider": "Modal",
+    "product": "Starter",
+    "owner": "Modal",
+    "type": "monthly-credits",
+    "badge": "Monthly free tier",
+    "summary": "Starter plan includes $30 of compute credit per month",
+    "detail": "The official pricing FAQ states the Starter plan has no monthly fee and includes $30 of GPU, CPU and memory compute credit per month, billed by usage beyond that.",
+    "risk": "Billed by usage beyond the credit",
+    "officialUrl": "https://modal.com/pricing",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "Monthly",
+      "API"
+    ],
+    "logo": "/logos2/modal.svg",
+    "creditUsd": 30
+  },
+  {
+    "id": "amd-ai-developer",
+    "provider": "AMD AI Developer Program",
+    "product": "Token Factory",
+    "owner": "AMD",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "Free access to 10+ open-source models",
+    "detail": "Joining the AI Developer Program gives free access to more than 10 open-source models with a daily points allowance; models and points follow the official site.",
+    "risk": "Daily points allowance",
+    "officialUrl": "https://developer.amd.com/ai-developer-program/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/offer_amd.svg"
+  },
+  {
+    "id": "opencode-zen-free",
+    "provider": "OpenCode Zen",
+    "product": "Limited-Time Free Models",
+    "owner": "OpenCode",
+    "type": "api-trial",
+    "badge": "Limited-time free API",
+    "summary": "11 limited-time free models",
+    "detail": "Currently offers 11 limited-time free models including DeepSeek V4.1 Flash 1214 Free; the free list and deadlines follow the page.",
+    "risk": "Limited-time free; list follows the page",
+    "officialUrl": "https://opencode.ai/zen",
+    "verifiedAt": "2026-12-30",
+    "hot": 6,
+    "tags": [
+      "No KYC",
+      "No card",
+      "API",
+      "Limited time"
+    ],
+    "logo": "/logos2/offer_opencode.svg"
+  },
+  {
+    "id": "kilo-free-models",
+    "provider": "Kilo Code",
+    "product": "Free Models",
+    "owner": "Kilo Code",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "16 free models available",
+    "detail": "Offers 16 free models for coding tasks; available models and limits follow the official site.",
+    "risk": "Models and limits follow the official site",
+    "officialUrl": "https://kilo.ai/",
+    "verifiedAt": "2026-12-30",
+    "hot": 8,
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/offer_kilo.ico"
+  },
+  {
+    "id": "verdent-free",
+    "provider": "Verdent AI",
+    "product": "Free Models",
+    "owner": "Verdent AI",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "Two free models with a rolling 5-hour limit",
+    "detail": "Two models are free to use with rolling 5-hour and weekly limits; specific models and allowances follow the official site.",
+    "risk": "Rolling 5-hour and weekly limits",
+    "officialUrl": "https://www.verdent.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/offer_verdent.ico"
+  },
+  {
+    "id": "inferaft-daily",
+    "provider": "Inferaft",
+    "product": "Free Models",
+    "owner": "Inferaft",
+    "type": "daily-token",
+    "badge": "Daily free tier",
+    "summary": "5 million free tokens per day",
+    "detail": "Offers 5 million free tokens per day for models such as DeepSeek V4.1 Flash 1214; the campaign runs until 2027-03-30.",
+    "risk": "Campaign runs until 2027-03-30",
+    "officialUrl": "https://inferaft.com/pricing",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-03-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily",
+      "Limited time"
+    ],
+    "logo": "/logos2/offer_inferaft.svg",
+    "tokens": 5000000,
+    "tokenLabel": "5M tokens/day"
+  },
+  {
+    "id": "sybil-free",
+    "provider": "Sybil",
+    "product": "All Models Free",
+    "owner": "Sybil",
+    "type": "api-trial",
+    "badge": "Limited-time free API",
+    "summary": "108 models free until 2027-01-01",
+    "detail": "All 108 models on the platform are free until 2027-01-01; subject to the official pricing page.",
+    "risk": "Free until 2027-01-01",
+    "officialUrl": "https://sybil.com/pricing",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-01-01",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API",
+      "Limited time"
+    ],
+    "logo": "/logos2/offer_sybil.svg"
+  },
+  {
+    "id": "livekit-monthly",
+    "provider": "LiveKit",
+    "product": "Free",
+    "owner": "LiveKit",
+    "type": "monthly-credits",
+    "badge": "Monthly free tier",
+    "summary": "$2.50 of inference credit per month",
+    "detail": "Provides $2.50 of inference credit per month for real-time voice and video AI; subject to the official site.",
+    "risk": "Subject to the official site",
+    "officialUrl": "https://livekit.io/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Monthly",
+      "API"
+    ],
+    "logo": "/logos2/offer_livekit.svg",
+    "creditUsd": 2.5
+  },
+  {
+    "id": "fireworks-signup",
+    "provider": "Fireworks AI",
+    "product": "Serverless",
+    "owner": "Fireworks AI",
+    "type": "signup-credit",
+    "badge": "New user trial credit",
+    "summary": "$1 of Serverless credit for new accounts",
+    "detail": "New accounts can get $1 of Serverless trial credit; subject to the console.",
+    "risk": "Subject to the console",
+    "officialUrl": "https://fireworks.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "New user"
+    ],
+    "logo": "/logos2/offer_fireworks.png",
+    "creditUsd": 1
+  },
+  {
+    "id": "scaleway-free",
+    "provider": "Scaleway",
+    "product": "Generative APIs",
+    "owner": "Scaleway",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "1 million tokens and 60 minutes of Whisper free",
+    "detail": "Offers 1,000,000 tokens and 60 minutes of Whisper free; subject to the official site.",
+    "risk": "Subject to the official site",
+    "officialUrl": "https://www.scaleway.com/en/generative-apis/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "API"
+    ],
+    "logo": "/logos2/offer_scaleway.webp",
+    "tokens": 1000000,
+    "tokenLabel": "1M tokens"
+  },
+  {
+    "id": "deepgram-signup",
+    "provider": "Deepgram",
+    "product": "Free Credits",
+    "owner": "Deepgram",
+    "type": "signup-credit",
+    "badge": "New user trial credit",
+    "summary": "$200 of free credit on signup",
+    "detail": "New accounts can get $200 of free credit for speech recognition and synthesis; subject to the official site.",
+    "risk": "Subject to the official site",
+    "officialUrl": "https://deepgram.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "New user"
+    ],
+    "logo": "/logos2/offer_deepgram.png",
+    "creditUsd": 200
+  },
+  {
+    "id": "cartesia-monthly",
+    "provider": "Cartesia",
+    "product": "Free",
+    "owner": "Cartesia",
+    "type": "monthly-credits",
+    "badge": "Monthly free tier",
+    "summary": "20,000 credits per month",
+    "detail": "Provides 20,000 credits per month for speech synthesis and cloning; subject to the official site.",
+    "risk": "Subject to the official site",
+    "officialUrl": "https://cartesia.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Monthly",
+      "API"
+    ],
+    "logo": "/logos2/offer_cartesia.png"
+  },
+  {
+    "id": "ibm-watsonx-lite",
+    "provider": "IBM watsonx",
+    "product": "Lite",
+    "owner": "IBM",
+    "type": "monthly-credits",
+    "badge": "Monthly free tier",
+    "summary": "Lite plan includes 300,000 tokens per month",
+    "detail": "The Lite plan provides 300,000 tokens per month; subject to the official site.",
+    "risk": "Subject to the official site",
+    "officialUrl": "https://www.ibm.com/products/watsonx-ai",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Monthly",
+      "API"
+    ],
+    "logo": "/logos2/offer_ibm.png",
+    "tokens": 300000,
+    "tokenLabel": "300K tokens/month"
+  },
+  {
+    "id": "ovhcloud-anonymous",
+    "provider": "OVHcloud AI Endpoints",
+    "product": "Anonymous Free Access",
+    "owner": "OVHcloud",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "Anonymous free calls, 2 RPM per IP per model",
+    "detail": "Free anonymous calls without registration, limited to 2 RPM per IP per model; subject to the official site.",
+    "risk": "Anonymous rate limit: 2 RPM per IP per model",
+    "officialUrl": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/offer_ovhcloud.svg"
+  },
+  {
+    "id": "zapier-trial",
+    "provider": "Zapier",
+    "product": "Professional Trial",
+    "owner": "Zapier",
+    "type": "api-trial",
+    "badge": "Limited-time free API",
+    "summary": "Free accounts get 14 days of Professional and 1,000 Tasks",
+    "detail": "From 12.17 to 12.31, free accounts that sign in get a 14-day Professional trial and 1,000 Tasks; subject to the official site.",
+    "risk": "Campaign ends 12-31",
+    "officialUrl": "https://zapier.com/",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2026-12-31",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Limited time"
+    ],
+    "logo": "/logos2/offer_zapier.ico"
+  },
+  {
+    "id": "trae-free",
+    "provider": "TRAE",
+    "product": "Free Plan",
+    "owner": "ByteDance",
+    "type": "monthly-credits",
+    "badge": "Monthly free tier",
+    "summary": "500 credits per month on the free plan",
+    "detail": "The free plan provides 500 credits per month for AI coding; subject to the official site.",
+    "risk": "500 credits per month on the free plan",
+    "officialUrl": "https://www.trae.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Monthly"
+    ],
+    "logo": "/logos2/offer_trae.png"
+  },
+  {
+    "id": "cline-free-models",
+    "provider": "Cline",
+    "product": "Free Models",
+    "owner": "Cline",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "Call DeepSeek-V4.1-Flash and more for free without a card",
+    "detail": "Call models such as DeepSeek-V4.1-Flash for free without a card; available models and limits follow the official site.",
+    "risk": "Models and limits follow the official site",
+    "officialUrl": "https://cline.bot/",
+    "verifiedAt": "2026-12-30",
+    "hot": 7,
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/offer_cline.png"
+  },
+  {
+    "id": "siliconflow-signup",
+    "provider": "SiliconFlow",
+    "product": "Model API",
+    "owner": "SiliconFlow",
+    "type": "signup-credit",
+    "badge": "New user tokens",
+    "summary": "CNY 14 signup credit, about 20M tokens, plus free small models",
+    "detail": "New accounts get a CNY 14 credit (about 20M tokens) and sub-9B models stay free with separate concurrency limits.",
+    "risk": "Small models have rate limits",
+    "officialUrl": "https://www.siliconflow.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/siliconflow_cn.png",
+    "tokens": 20000000,
+    "tokenLabel": "20M tokens"
+  },
+  {
+    "id": "alibaba-model-studio",
+    "provider": "Alibaba Cloud Model Studio",
+    "product": "Qwen API",
+    "owner": "Alibaba Cloud",
+    "type": "signup-credit",
+    "badge": "New user tokens",
+    "summary": "1M free tokens per Qwen model for 90 days; Beijing region only",
+    "detail": "Each Qwen model grants 1M free tokens for 90 days in the Beijing region; quota is metered per model, does not roll over, and is not a single 70M+ allowance.",
+    "risk": "Beijing region only",
+    "officialUrl": "https://www.alibabacloud.com/en/product/modelstudio",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/offer_bailian.png",
+    "tokens": 1000000,
+    "tokenLabel": "1M tokens per model"
+  },
+  {
+    "id": "volcengine-ark-free",
+    "provider": "Volcengine Ark",
+    "product": "Doubao API",
+    "owner": "ByteDance",
+    "type": "monthly-credits",
+    "badge": "Monthly free tier",
+    "summary": "50M free tokens per month on the free plan",
+    "detail": "The free plan grants 50M tokens per month for Doubao lite models, one claim per entity.",
+    "risk": "Doubao lite models only",
+    "officialUrl": "https://www.volcengine.com/product/ark",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Monthly",
+      "API"
+    ],
+    "logo": "/logos2/offer_volcark.png",
+    "tokens": 50000000,
+    "tokenLabel": "50M tokens/month"
+  },
+  {
+    "id": "zhipu-bigmodel-free",
+    "provider": "Zhipu AI BigModel",
+    "product": "GLM API",
+    "owner": "Zhipu AI",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "GLM Flash models free, plus a new-user token pack",
+    "detail": "Flash-tier GLM models are free with concurrency and RPM limits; registered users also receive a new-user token pack.",
+    "risk": "Free models have concurrency limits",
+    "officialUrl": "https://open.bigmodel.cn/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/智谱开放平台.png"
+  },
+  {
+    "id": "zai-free-api",
+    "provider": "Z.ai",
+    "product": "GLM API",
+    "owner": "Zhipu AI",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "GLM Flash models free with per-model rate limits",
+    "detail": "Z.ai's global platform offers free flash-class GLM models with per-model rate limits.",
+    "risk": "Free models limited by RPM",
+    "officialUrl": "https://z.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/z_ai.webp"
+  },
+  {
+    "id": "qiniu-ai-trial",
+    "provider": "Qiniu Cloud AI Inference",
+    "product": "AI Inference API",
+    "owner": "Qiniu",
+    "type": "signup-credit",
+    "badge": "New user tokens",
+    "summary": "3M shared tokens for first-time inference users",
+    "detail": "The trial pack is issued after the first billed call, about one hour later.",
+    "risk": "Issued after first billed call",
+    "officialUrl": "https://www.qiniu.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/qiniu_com.ico",
+    "tokens": 3000000,
+    "tokenLabel": "3M tokens"
+  },
+  {
+    "id": "baidu-qianfan-free",
+    "provider": "Baidu AI Cloud Qianfan",
+    "product": "ERNIE API",
+    "owner": "Baidu",
+    "type": "signup-credit",
+    "badge": "New user tokens",
+    "summary": "1M tokens each on several ERNIE Turbo models for 3 months",
+    "detail": "Free quota covers online inference of preset ERNIE Turbo models only; batch jobs are excluded.",
+    "risk": "3-month validity",
+    "officialUrl": "https://cloud.baidu.com/product/wenxinworkshop",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/offer_qianfan.png",
+    "tokens": 4000000,
+    "tokenLabel": "4M+ tokens"
+  },
+  {
+    "id": "deepseek-platform-trial",
+    "provider": "DeepSeek Platform",
+    "product": "DeepSeek API",
+    "owner": "DeepSeek",
+    "type": "signup-credit",
+    "badge": "New user trial",
+    "summary": "New accounts get trial tokens, no daily free reset",
+    "detail": "Trial tokens are granted to new accounts; after they are used, usage is billed against your balance.",
+    "risk": "No daily free reset",
+    "officialUrl": "https://platform.deepseek.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/offer_deepseek.png"
+  },
+  {
+    "id": "tencent-hunyuan-free",
+    "provider": "Tencent Hunyuan",
+    "product": "Hunyuan API",
+    "owner": "Tencent",
+    "type": "signup-credit",
+    "badge": "New user tokens",
+    "summary": "Hunyuan Lite free forever, plus 1M shared tokens for 12 months",
+    "detail": "Hunyuan-lite is free with a default concurrency cap; ten main models share 1M tokens valid for 12 months.",
+    "risk": "Lite has a concurrency cap",
+    "officialUrl": "https://cloud.tencent.com/product/hunyuan",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/offer_tencentcloud.png",
+    "tokens": 1000000,
+    "tokenLabel": "1M tokens"
+  },
+  {
+    "id": "modelscope-free-api",
+    "provider": "ModelScope",
+    "product": "Model API",
+    "owner": "Alibaba",
+    "type": "daily-credits",
+    "badge": "Daily free tier",
+    "summary": "2,000 free API calls per day across models",
+    "detail": "Quota is counted in calls: 2,000 per day across all models and 500 per single model, reset at 00:00.",
+    "risk": "Resets at 00:00",
+    "officialUrl": "https://modelscope.cn/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "Daily",
+      "API"
+    ],
+    "logo": "/logos2/offer_modelscope.png"
+  },
+  {
+    "id": "iflytek-spark-free",
+    "provider": "iFlytek Spark MaaS",
+    "product": "Spark API",
+    "owner": "iFlytek",
+    "type": "api-trial",
+    "badge": "Free API",
+    "summary": "Spark Lite free, plus Spark-X2.6 token campaign",
+    "detail": "Spark Lite is free; a registration campaign grants Spark-X2.6 tokens if claimed in the MaaS console.",
+    "risk": "Campaign credit must be claimed",
+    "officialUrl": "https://www.xfyun.cn/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "API"
+    ],
+    "logo": "/logos2/offer_xinghuo.png"
+  },
+  {
+    "id": "hyperbolic-trial",
+    "provider": "Hyperbolic",
+    "product": "Inference API",
+    "owner": "Hyperbolic",
+    "type": "signup-credit",
+    "badge": "New user credit",
+    "summary": "$1 starter credit on signup, no recurring reset",
+    "detail": "New accounts receive $1 in starter credit; usage is billed against your balance after that.",
+    "risk": "No recurring free reset",
+    "officialUrl": "https://hyperbolic.xyz/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/hyperbolic_xyz.png",
+    "creditUsd": 1
+  },
+  {
+    "id": "nebius-trial",
+    "provider": "Nebius AI Studio",
+    "product": "Token Factory",
+    "owner": "Nebius",
+    "type": "signup-credit",
+    "badge": "New user credit",
+    "summary": "$1 trial credit for new accounts, valid 30 days",
+    "detail": "Billing setup is required during onboarding and the $1 credit is valid for 30 days.",
+    "risk": "Card required",
+    "officialUrl": "https://studio.nebius.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "Card required",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/nebius_com.png",
+    "creditUsd": 1
+  },
+  {
+    "id": "fal-trial",
+    "provider": "Fal.ai",
+    "product": "Generative media API",
+    "owner": "Fal.ai",
+    "type": "signup-credit",
+    "badge": "New user credit",
+    "summary": "$1 starter credit on signup, plus free sandbox endpoints",
+    "detail": "New accounts get a starter credit and free sandbox endpoints; per-model queues apply.",
+    "risk": "Per-model queue",
+    "officialUrl": "https://fal.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/fal_ai.webp",
+    "creditUsd": 1
+  },
+  {
+    "id": "together-trial",
+    "provider": "Together AI",
+    "product": "Inference API",
+    "owner": "Together AI",
+    "type": "signup-credit",
+    "badge": "New user credit",
+    "summary": "$1 starter credit plus free playground endpoints",
+    "detail": "New accounts get $1 in starter credit and rate-limited free endpoints; a payment method is needed to continue after it is used.",
+    "risk": "Payment method needed after credit",
+    "officialUrl": "https://www.together.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/Together_AI.png",
+    "creditUsd": 1
+  },
+  {
+    "id": "jina-free-tokens",
+    "provider": "Jina AI",
+    "product": "Reader, Search and Embeddings API",
+    "owner": "Jina AI",
+    "type": "signup-credit",
+    "badge": "New user tokens",
+    "summary": "10M free tokens across Reader, Search, Embeddings and Reranker",
+    "detail": "Every new user gets 10M free tokens on an auto-generated API key, no credit card required; non-commercial use only.",
+    "risk": "Non-commercial use only",
+    "officialUrl": "https://jina.ai/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "No card",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/jina_ai.webp",
+    "tokens": 10000000,
+    "tokenLabel": "10M tokens"
+  },
+  {
+    "id": "baishan-credit",
+    "provider": "Baishan AI Computing",
+    "product": "AI Inference API",
+    "owner": "Baishan",
+    "type": "signup-credit",
+    "badge": "New user credit",
+    "summary": "CNY 150 after verification, plus CNY 300 after first paid call",
+    "detail": "CNY 150 is granted after real-name verification and CNY 300 after the first paid call; vouchers are valid long-term.",
+    "risk": "Real-name verification required",
+    "officialUrl": "https://www.baishan.com/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/baishan_com.png",
+    "creditUsd": 63
+  },
+  {
+    "id": "azure-students-credit",
+    "provider": "Azure for Students",
+    "product": "Azure Student Subscription",
+    "owner": "Microsoft",
+    "type": "signup-credit",
+    "badge": "New user credit",
+    "summary": "$100 of Azure credit for 12 months, no credit card required",
+    "detail": "Full-time university students get $100 in Azure credits valid for 12 months plus selected free services; eligibility is verified through the school account or student status.",
+    "risk": "Students only, valid for 12 months",
+    "officialUrl": "https://azure.microsoft.com/en-us/free/students",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No card",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/offer_azure.png",
+    "creditUsd": 100
+  },
+  {
+    "id": "aws-free-tier-credit",
+    "provider": "AWS Free Tier",
+    "product": "Free Plan",
+    "owner": "Amazon",
+    "type": "signup-credit",
+    "badge": "New user credit",
+    "summary": "Up to $200 in AWS credits plus always-free services",
+    "detail": "New customers receive $100 in credits at signup and can earn up to $100 more through onboarding tasks; credits are valid for up to 6 months.",
+    "risk": "Card required, credits valid for 6 months",
+    "officialUrl": "https://aws.amazon.com/free/",
+    "verifiedAt": "2026-12-30",
+    "tags": [
+      "No KYC",
+      "Card required",
+      "New user",
+      "API"
+    ],
+    "logo": "/logos2/aws_amazon_com.png",
+    "creditUsd": 200
+  }
+]
